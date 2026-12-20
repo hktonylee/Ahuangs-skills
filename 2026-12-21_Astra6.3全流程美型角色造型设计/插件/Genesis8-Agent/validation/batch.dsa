@@ -1,0 +1,21 @@
+(function(){
+var dir="D:/Temp/G8DufBlIUGG/",mgr=App.getContentMgr(),cases=/*CASES*/[];
+if(App.instanceNameSuffix().indexOf('G8DufBlIUGG')<0||Scene.getNumNodes())return;
+function emit(x){var f=new DzFile(dir+"batch.jsonl");f.open(f.WriteOnly|f.Append);f.writeLine(JSON.stringify(x));f.close();}
+try{
+var libs=["G:/DAZ3D/MyInstall","G:/DAZXD/ContentXD"];
+for(var l=0;l<libs.length;l++)if(!mgr.contentDirectoryIsMapped(libs[l]))mgr.addContentDirectory(libs[l]);
+for(var i=0;i<cases.length;i++){
+Scene.clear();var file=cases[i][0],names=cases[i][1];
+if(!mgr.openFile(dir+file,true))throw file;
+Scene.update();processEvents();Scene.update();
+var n=Scene.getNode(0),o=n.getObject(),values={};
+for(var j=0;j<names.length;j++){
+var k=names[j],m=o.findModifier(k),p=m?m.getValueChannel():n.findProperty(k);
+values[k]=p?[p.getRawValue(),p.getValue(),p.isHidden(),p.isLocked()]:null;
+}
+emit({file:file,root:n.getName(),values:values});
+}
+}catch(e){emit({error:String(e),line:e.lineNumber});}
+Scene.clear();App.quit();
+})();

@@ -1,0 +1,14 @@
+2026-12-17 01:16:04.686 [WARNING] :: \src\sdksource\fileinput\dzassetdaz.cpp(887): Duplicate formula found:
+Previous:
+	File: G:/DAZXD/ContentXD/data/DAZ 3D/Genesis 8/Female/Morphs/NobQueen/Aichan/Aican Body.dsf
+	Owner: Genesis8Female
+	Input URI: Genesis8Female:/data/DAZ%203D/Genesis%208/Female/Morphs/NobQueen/Aichan/Aican%20Body.dsf#Aican%20Body-0xa350e06?value
+	Input: Aican Body
+	Output URI: lowerJaw:/data/Daz%203D/Genesis%208/Female/Genesis8Female.dsf#lowerJaw?end_point/x
+	Output: xEnd
+Duplicate:
+	File: G:/DAZXD/ContentXD/data/DAZ 3D/Genesis 8/Female/Morphs/NobQueen/Aichan/Aican Body.dsf
+	Owner: Genesis8Female
+	Input URI: Genesis8Female:/data/DAZ%203D/Genesis%208/Female/Morphs/NobQueen/Aichan/Aican%20Body.dsf#Aican%20Body-0xa350e06?value
+	Input: Aican Body
+	Output URI: lowerJaw:/data/Daz%203D/Genesis%208/Female/Genesis8Female.dsf#lowerJaw?end_point/x

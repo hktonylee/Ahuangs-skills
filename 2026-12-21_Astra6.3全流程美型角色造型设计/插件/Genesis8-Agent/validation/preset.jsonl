@@ -1,0 +1,4 @@
+{"file":"8base.duf","root":"Genesis8Female","values":{"Aican Head":[0,0],"Aican Body":[0,0],"FBMPearFigure":[0,0],"eCTRLMouthSmile":[0,0]},"vertices":65806,"moved":0,"max_cm":0}
+{"file":"head55.duf","root":"Genesis8Female","values":{"Aican Head":[0.550000011920929,0.550000011920929],"Aican Body":[0,0],"FBMPearFigure":[0,0],"eCTRLMouthSmile":[0,0]},"vertices":65806,"moved":5010,"max_cm":0.9246847840091614}
+{"file":"8.1base.duf","root":"Genesis8_1Female","values":{"Aican Head":[0,0],"Aican Body":[0,0],"FBMPearFigure":[0,0],"facs_ctrl_MouthSmile":[0,0]},"vertices":262514,"moved":0,"max_cm":0}
+{"file":"head55.duf","root":"Genesis8_1Female","values":{"Aican Head":[0.550000011920929,0.550000011920929],"Aican Body":[0,0],"FBMPearFigure":[0,0],"facs_ctrl_MouthSmile":[0,0]},"vertices":262514,"moved":19908,"max_cm":0.9219883982981233}

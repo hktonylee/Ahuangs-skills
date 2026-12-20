@@ -1,0 +1,34 @@
+(function(){
+var dir="D:/Temp/G8DufBlIUGG/",mgr=App.getContentMgr();
+if(App.instanceNameSuffix().indexOf('G8DufBlIUGG')<0||Scene.getNumNodes())return;
+function emit(x){var f=new DzFile(dir+"preset.jsonl");f.open(f.WriteOnly|f.Append);f.writeLine(JSON.stringify(x));f.close();}
+try{
+var libs=["G:/DAZ3D/MyInstall","G:/DAZXD/ContentXD"];
+for(var l=0;l<libs.length;l++)if(!mgr.contentDirectoryIsMapped(libs[l]))mgr.addContentDirectory(libs[l]);
+for(var g=0;g<2;g++){
+var gen=g?"8.1":"8",names=["Aican Head","Aican Body","FBMPearFigure",g?"facs_ctrl_MouthSmile":"eCTRLMouthSmile"];
+var base=[];
+for(var i=0;i<2;i++){
+Scene.clear();var file=gen+["base","mix","reset"][i]+".duf";
+file=gen+'base.duf';
+if(!mgr.openFile(dir+file,true))throw file;
+if(i){Scene.setPrimarySelection(Scene.getNode(0));file='head55.duf';if(!mgr.openFile(dir+file,true))throw file;}
+Scene.update();processEvents();Scene.update();
+var n=Scene.getNode(0),o=n.getObject(),values={};
+for(var j=0;j<names.length;j++){
+var k=names[j],m=o.findModifier(k),p=m?m.getValueChannel():n.findProperty(k);
+values[k]=p?[p.getRawValue(),p.getValue()]:null;
+}
+var geom=o.getCachedGeom(),mx=0,count=0;
+for(var q=0;q<geom.getNumVertices();q+=5){
+var v=geom.getVertex(q);
+if(!i)base[q]=[v.x,v.y,v.z];
+var a=base[q],dx=v.x-a[0],dy=v.y-a[1],dz=v.z-a[2],d=Math.sqrt(dx*dx+dy*dy+dz*dz);
+if(d>0.0001)count++;mx=Math.max(d,mx);
+}
+emit({file:file,root:n.getName(),values:values,vertices:geom.getNumVertices(),moved:count,max_cm:mx});
+}
+}
+}catch(e){emit({error:String(e),line:e.lineNumber});}
+Scene.clear();App.quit();
+})();

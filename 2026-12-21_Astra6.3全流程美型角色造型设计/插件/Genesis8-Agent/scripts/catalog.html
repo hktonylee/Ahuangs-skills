@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genesis 8 · 变形参数表</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f6;color:#1a262c;margin:0;font:14px/1.6 system-ui,"PingFang SC",sans-serif}main{max-width:1440px;padding:28px 4vw;margin:auto}header,.tools,.actions,.pager{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,.pager{justify-content:space-between}header small{font:600 12px ui-monospace,monospace;letter-spacing:2px;color:#2a6966}h1{font-size:28px;margin:4px 0 14px;letter-spacing:1px}h2{font-size:17px;margin:0 0 10px}p{color:#54616a;font-size:13px}input,select,button,textarea{font:inherit;color:inherit;border:1px solid #ccd6d7;border-radius:6px;padding:8px 10px;background:white;min-width:0}button{cursor:pointer;background:#165e59;color:white;border:1px solid #165e59}button:hover{background:#0f4844}button:disabled{opacity:.4;cursor:default}input:focus,select:focus,textarea:focus{outline:2px solid #65b9b0}input:invalid{border-color:#be422f}.tools{margin:6px 0 20px}.tools input{flex:1;min-width:200px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:20px}.list,aside{background:white;border:1px solid #dbe1e1;border-radius:10px;overflow:hidden}.list{overflow:auto}aside{padding:18px;position:sticky;top:20px;align-self:start}.pager{padding:12px 16px}.pager button,.soft{background:white;color:#214644;border-color:#d2dcdc}.pager button:hover,.soft:hover{background:#edf4f2}table{border-collapse:collapse;width:100%;text-align:left}td,th{border-top:1px solid #e7ebea;padding:12px}th{font-weight:500;color:#52626a;font-size:13px;background:#f7f9fa}td small,td code{display:block;color:#607281;font-size:12px;overflow-wrap:anywhere}td code{margin:3px 0}td input{max-width:84px;padding:6px}td button{font-size:13px;padding:6px 10px}td:last-child{white-space:nowrap}td:first-child{width:39%;min-width:175px}td:nth-child(2){min-width:112px}.moved{color:#12645b}.review{color:#93551e}.duf_only{color:#6f6f77}textarea{background:#f7f9fa;font:12px/1.75 ui-monospace,monospace;width:100%;resize:vertical}summary{cursor:pointer;color:#23645d;font-size:12px}details{max-width:290px;overflow-wrap:anywhere}#count{font-weight:600}#msg{color:#12645b;min-height:20px}#figure{font-weight:600}.actions{margin-top:12px}
+@media(max-width:1050px){.layout{grid-template-columns:1fr}aside{position:static;grid-row:1}textarea{height:95px}main{padding:20px}}
+</style>
+<main><header><div><small>GENESIS 8　/　BLENDER</small><h1>变形参数表</h1></div>
+<select id="figure" aria-label="基础人物"><option value="8">G8 Female</option><option value="8M">G8 Male</option><option value="8.1">G8.1 Female</option><option value="8.1M">G8.1 Male</option></select></header>
+<div class="tools"><input type="search" id="search" aria-label="搜索" placeholder="搜索部位、中文标签、内部名或资源包">
+<select id="kind" aria-label="类型"><option value="Modifier/Shape">塑形</option><option value="Modifier/Pose">表情与姿态</option><option value="">所有可写类型</option></select>
+<select id="area" aria-label="部位"></select>
+<select id="status" aria-label="实测"><option value="">全部状态</option><option value="moved">实测移动</option><option value="review">需复核</option><option value="duf_only">仅写 DUF</option><option value="untested">未测</option></select></div>
+<div class="layout"><div class="list"><div class="pager"><span id="count"></span><div><button id="prev">上一页</button> <span id="page"></span> <button id="next">下一页</button></div></div>
+<table><thead><tr><th>参数与来源</th><th>部位及范围</th><th>Blender 验证</th><th>配方值</th></tr></thead><tbody></tbody></table></div>
+<aside><h2>DUF 配方</h2><p>输入目标值后点「加入」。0.25 表示 25%。每个人物的配方独立，关闭页面前请下载。</p>
+<textarea id="recipe" rows="9" readonly aria-label="JSON 配方"></textarea>
+<div class="actions"><button id="save">下载 JSON</button><button class="soft" id="clear">清空</button></div>
+<p id="msg" aria-live="polite"></p><h2>怎样读结果</h2>
+<p>「实测移动」表示中立姿势下单独试调产生顶点位移。数值为本次最大位移。骨骼缩放按静态近似处理。</p>
+<p>「需复核」包含依赖姿势或其他滑块的参数。「仅写 DUF」暂不支持在此静态模型上还原。</p>
+<p>只读定义、附件与修正项见 <a href="channels.jsonl">原始索引</a>。使用方法见 <a href="../AGENT.md">操作入口</a>。</p></aside></div></main>
+<script>
+const data=__ROWS__;
+const $=s=>document.querySelector(s),fig=$('#figure'),q=$('#search'),kind=$('#kind'),area=$('#area'),statusSel=$('#status');
+const modes={delta:'顶点位移',linked:'联动',rest:'骨骼近似',duf:'仅写入'},states={moved:'实测移动',review:'需复核',duf_only:'仅写 DUF',untested:'未测'};
+let page=0;const size=45,recipes={},ids={};
+function recipe(){return recipes[fig.value]??=Object.create(null)}
+function display(){ $('#recipe').value=JSON.stringify(recipe(),null,2);$('#save').disabled=!Object.keys(recipe()).length; }
+function add(parent,tag,t,cls){let el=document.createElement(tag);el.textContent=t??'';if(cls)el.className=cls;parent.append(el);return el}
+function areas(){area.replaceChildren(new Option('所有部位',''));for(let k of [...new Set(data[fig.value].map(r=>r.category))].sort((a,b)=>a.localeCompare(b,'zh')))area.add(new Option(k,k))}
+function view(){
+ let terms=q.value.trim().toLowerCase().split(/\s+/),rows=data[fig.value].filter(r=>(!kind.value||r.kind===kind.value)&&(!area.value||r.category===area.value)&&(!statusSel.value||r.mesh_status===statusSel.value)&&terms.every(t=>[r.name,r.label,r.category,r.file,r.pack,r.id].join(' ').toLowerCase().includes(t)));
+ let pages=Math.max(1,Math.ceil(rows.length/size));page=Math.min(pages-1,Math.max(0,page));$('#count').textContent=rows.length+' 项 · '+rows.filter(r=>r.mesh_status==='moved').length+' 项实测移动';
+ $('#page').textContent=(page+1)+' / '+pages;$('#prev').disabled=!page;$('#next').disabled=page===pages-1;
+ let tb=$('tbody');tb.replaceChildren();display();
+ for(let r of rows.slice(page*size,page*size+size)){
+  let tr=add(tb,'tr'),a=add(tr,'td'),b=add(tr,'td'),c=add(tr,'td'),d=add(tr,'td');
+  add(a,'strong',r.label||r.name);add(a,'code',r.name);let det=add(a,'details');add(det,'summary',(r.pack||r.library).split('-')[0]+(r.key?' · 同名':''));
+  add(det,'small',r.file);add(det,'small',r.flags.join(' / '));
+  add(b,'span',r.category);add(b,'small',r.min+' 到 '+r.max);
+  add(c,'span',states[r.mesh_status],r.mesh_status);add(c,'small',modes[r.mode]+(r.max_mm!=null?' · '+Number(r.max_mm.toPrecision(3))+' mm':''));
+  const input=add(d,'input'),key=r.key||r.name;input.type='number';input.min=r.min;input.max=r.max;input.step='any';input.required=true;input.setAttribute('aria-label',r.name);input.value=recipe()[key]??r.default;
+  let btn=add(d,'button',key in recipe()?'更新':'加入');btn.onclick=()=>{
+    if(!input.reportValidity())return;
+    const existing=ids[fig.value]??=Object.create(null);
+    if(existing[r.id]&&existing[r.id]!==key){$('#msg').textContent='同一个内部 ID 只能选一个来源。';return}
+    existing[r.id]=key;recipe()[key]=input.valueAsNumber;display();btn.textContent='更新';$('#msg').textContent='已加入 '+r.name;
+  }
+ }
+}
+for(let el of [q,kind,area,statusSel,fig])el.oninput=()=>{if(el===fig)areas();page=0;$('#msg').textContent='';view()};
+$('#prev').onclick=()=>{page--;view()};$('#next').onclick=()=>{page++;view()};
+$('#clear').onclick=()=>{delete recipes[fig.value];delete ids[fig.value];$('#msg').textContent='';view()};
+$('#save').onclick=()=>{let url=URL.createObjectURL(new Blob([$('#recipe').value],{type:'application/json'}));let link=document.createElement('a');link.href=url;link.download='G'+fig.value+'-配方.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+areas();view();
+</script></html>
