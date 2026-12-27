@@ -1,0 +1,884 @@
+[
+  {
+    "id": "S03a",
+    "stage": "S03",
+    "role": "早期低髻试镜",
+    "package": "ShotHistory",
+    "file": "scenes/S03a.blend",
+    "objects": 20,
+    "packed_images": 10,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "view",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S03a",
+    "bytes": 55646872
+  },
+  {
+    "id": "S03b",
+    "stage": "S03",
+    "role": "基础角色与眉睫",
+    "package": "ShotHistory",
+    "file": "scenes/S03b.blend",
+    "objects": 12,
+    "packed_images": 5,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": null,
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S03b",
+    "bytes": 49719336
+  },
+  {
+    "id": "S04",
+    "stage": "S04",
+    "role": "发型体积与分区",
+    "package": "ShotHistory",
+    "file": "scenes/S04.blend",
+    "objects": 30,
+    "packed_images": 5,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "斜前",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S04",
+    "bytes": 82620888
+  },
+  {
+    "id": "S05",
+    "stage": "S05",
+    "role": "毛发根部绑定",
+    "package": "ShotHistory",
+    "file": "scenes/S05.blend",
+    "objects": 31,
+    "packed_images": 5,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "斜前",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S05",
+    "bytes": 78820878
+  },
+  {
+    "id": "S06",
+    "stage": "S06",
+    "role": "毛发反射标定",
+    "package": "ShotHistory",
+    "file": "scenes/S06.blend",
+    "objects": 31,
+    "packed_images": 5,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "斜前",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S06",
+    "bytes": 78867370
+  },
+  {
+    "id": "S07a",
+    "stage": "S07",
+    "role": "局部车厢白模",
+    "package": "ShotHistory",
+    "file": "scenes/S07a.blend",
+    "objects": 215,
+    "packed_images": 0,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "参考机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S07a",
+    "bytes": 2031507
+  },
+  {
+    "id": "S07b",
+    "stage": "S07",
+    "role": "完整车厢",
+    "package": "ShotHistory",
+    "file": "scenes/S07b.blend",
+    "objects": 1053,
+    "packed_images": 2,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "02 · 参考机位",
+    "engine": "BLENDER_EEVEE",
+    "direct": false,
+    "restore_command": "python3 restore.py S07b",
+    "bytes": 54040864
+  },
+  {
+    "id": "S07c",
+    "stage": "S07",
+    "role": "坐姿与惊醒预演",
+    "package": "ShotHistory",
+    "file": "scenes/S07c.blend",
+    "objects": 1100,
+    "packed_images": 2,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "车窗 | 竖幅",
+    "engine": "BLENDER_WORKBENCH",
+    "direct": false,
+    "restore_command": "python3 restore.py S07c",
+    "bytes": 56655790
+  },
+  {
+    "id": "S07d",
+    "stage": "S07",
+    "role": "早期阅读构图",
+    "package": "ShotHistory",
+    "file": "scenes/S07d.blend",
+    "objects": 251,
+    "packed_images": 5,
+    "interval": [
+      1,
+      250
+    ],
+    "camera": "车窗阅读",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S07d",
+    "bytes": 116593265
+  },
+  {
+    "id": "S08",
+    "stage": "S08",
+    "role": "初版服装试穿",
+    "package": "ShotHistory",
+    "file": "scenes/S08.blend",
+    "objects": 1102,
+    "packed_images": 8,
+    "interval": [
+      88,
+      88
+    ],
+    "camera": "车窗 | 竖幅",
+    "engine": "BLENDER_WORKBENCH",
+    "direct": false,
+    "restore_command": "python3 restore.py S08",
+    "bytes": 76901069
+  },
+  {
+    "id": "S09a",
+    "stage": "S09",
+    "role": "低机位与窗光",
+    "package": "ShotHistory",
+    "file": "scenes/S09a.blend",
+    "objects": 1176,
+    "packed_images": 9,
+    "interval": [
+      88,
+      88
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S09a",
+    "bytes": 82124008
+  },
+  {
+    "id": "S09b",
+    "stage": "S09",
+    "role": "肩颈测试",
+    "package": "ShotHistory",
+    "file": "scenes/S09b.blend",
+    "objects": 1178,
+    "packed_images": 9,
+    "interval": [
+      88,
+      93
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S09b",
+    "bytes": 81266637
+  },
+  {
+    "id": "S10a",
+    "stage": "S10",
+    "role": "惊醒主动作",
+    "package": "ShotHistory",
+    "file": "scenes/S10a.blend",
+    "objects": 1176,
+    "packed_images": 9,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S10a",
+    "bytes": 103783760
+  },
+  {
+    "id": "S10b",
+    "stage": "S10",
+    "role": "放松姿态试演",
+    "package": "ShotHistory",
+    "file": "scenes/S10b.blend",
+    "objects": 1176,
+    "packed_images": 9,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S10b",
+    "bytes": 101663783
+  },
+  {
+    "id": "S11",
+    "stage": "S11",
+    "role": "生产服装定版",
+    "package": "ShotHistory",
+    "file": "scenes/S11.blend",
+    "objects": 1186,
+    "packed_images": 17,
+    "interval": [
+      88,
+      88
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S11",
+    "bytes": 100698062
+  },
+  {
+    "id": "S12",
+    "stage": "S12",
+    "role": "首轮布料解算",
+    "package": "ShotHistory",
+    "file": "scenes/S12.blend",
+    "objects": 1186,
+    "packed_images": 11,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S12",
+    "bytes": 285160169
+  },
+  {
+    "id": "S13",
+    "stage": "S13",
+    "role": "肩颈长度与联动",
+    "package": "ShotHistory",
+    "file": "scenes/S13.blend",
+    "objects": 1186,
+    "packed_images": 11,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S13",
+    "bytes": 285160363
+  },
+  {
+    "id": "S14",
+    "stage": "S14",
+    "role": "书本与局部气流",
+    "package": "ShotHistory",
+    "file": "scenes/S14.blend",
+    "objects": 1198,
+    "packed_images": 11,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S14",
+    "bytes": 340463072
+  },
+  {
+    "id": "S15",
+    "stage": "S15",
+    "role": "带道具重算服装",
+    "package": "ShotHistory",
+    "file": "scenes/S15.blend",
+    "objects": 1199,
+    "packed_images": 11,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S15",
+    "bytes": 340469112
+  },
+  {
+    "id": "S16",
+    "stage": "S16",
+    "role": "头形候选筛选",
+    "package": "ShotHistory",
+    "file": "scenes/S16.blend",
+    "objects": 1199,
+    "packed_images": 11,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S16",
+    "bytes": 340485525
+  },
+  {
+    "id": "S17",
+    "stage": "S17",
+    "role": "五官局部修正",
+    "package": "ShotHistory",
+    "file": "scenes/S17.blend",
+    "objects": 1199,
+    "packed_images": 11,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S17",
+    "bytes": 340476838
+  },
+  {
+    "id": "S18",
+    "stage": "S18",
+    "role": "基础皮肤与眉睫",
+    "package": "ShotHistory",
+    "file": "scenes/S18.blend",
+    "objects": 1215,
+    "packed_images": 18,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S18",
+    "bytes": 419271804
+  },
+  {
+    "id": "S19",
+    "stage": "S19",
+    "role": "头皮重定位",
+    "package": "ShotHistory",
+    "file": "scenes/S19.blend",
+    "objects": 1215,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S19",
+    "bytes": 428138443
+  },
+  {
+    "id": "S20",
+    "stage": "S20",
+    "role": "密度与透光",
+    "package": "ShotHistory",
+    "file": "scenes/S20.blend",
+    "objects": 1215,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S20",
+    "bytes": 412174052
+  },
+  {
+    "id": "S21",
+    "stage": "S21",
+    "role": "发梢动力学",
+    "package": "ShotHistory",
+    "file": "scenes/S21.blend",
+    "objects": 1217,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S21",
+    "bytes": 439083186
+  },
+  {
+    "id": "S22",
+    "stage": "S22",
+    "role": "带发头形复选",
+    "package": "ShotHistory",
+    "file": "scenes/S22.blend",
+    "objects": 1217,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S22",
+    "bytes": 439106924
+  },
+  {
+    "id": "S23",
+    "stage": "S23",
+    "role": "镜头内五官确认",
+    "package": "ShotHistory",
+    "file": "scenes/S23.blend",
+    "objects": 1217,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S23",
+    "bytes": 439113543
+  },
+  {
+    "id": "S24",
+    "stage": "S24",
+    "role": "日光与天空分离",
+    "package": "ShotHistory",
+    "file": "scenes/S24.blend",
+    "objects": 1220,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S24",
+    "bytes": 440706453
+  },
+  {
+    "id": "S25",
+    "stage": "S25",
+    "role": "手臂与手部基础形体",
+    "package": "ShotHistory",
+    "file": "scenes/S25.blend",
+    "objects": 1220,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S25",
+    "bytes": 440709614
+  },
+  {
+    "id": "S26",
+    "stage": "S26",
+    "role": "关节联动校正",
+    "package": "ShotHistory",
+    "file": "scenes/S26.blend",
+    "objects": 1220,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S26",
+    "bytes": 448774194
+  },
+  {
+    "id": "S27",
+    "stage": "S27",
+    "role": "双手静态受力",
+    "package": "ShotHistory",
+    "file": "scenes/S27.blend",
+    "objects": 1220,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S27",
+    "bytes": 450931923
+  },
+  {
+    "id": "S28",
+    "stage": "S28",
+    "role": "双手时序与接触",
+    "package": "ShotHistory",
+    "file": "scenes/S28.blend",
+    "objects": 1220,
+    "packed_images": 20,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S28",
+    "bytes": 453479164
+  },
+  {
+    "id": "S29",
+    "stage": "S29",
+    "role": "手臂着色与迁移审计",
+    "package": "ShotHistory",
+    "file": "scenes/S29.blend",
+    "objects": 1220,
+    "packed_images": 22,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S29",
+    "bytes": 465079393
+  },
+  {
+    "id": "S30",
+    "stage": "S30",
+    "role": "眼口驱动修复",
+    "package": "ShotHistory",
+    "file": "scenes/S30.blend",
+    "objects": 1222,
+    "packed_images": 23,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S30",
+    "bytes": 484335035
+  },
+  {
+    "id": "S31",
+    "stage": "S31",
+    "role": "面部材质迁移",
+    "package": "ShotHistory",
+    "file": "scenes/S31.blend",
+    "objects": 1222,
+    "packed_images": 30,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S31",
+    "bytes": 534071000
+  },
+  {
+    "id": "S32a",
+    "stage": "S32",
+    "role": "静态结构灰模",
+    "package": "ShotHistory",
+    "file": "scenes/S32a.blend",
+    "objects": 14,
+    "packed_images": 0,
+    "interval": [
+      1,
+      1
+    ],
+    "camera": "结构机位.002",
+    "engine": "BLENDER_WORKBENCH",
+    "direct": false,
+    "restore_command": "python3 restore.py S32a",
+    "bytes": 552023476
+  },
+  {
+    "id": "S32b",
+    "stage": "S32",
+    "role": "动态服装细件",
+    "package": "ShotHistory",
+    "file": "scenes/S32b.blend",
+    "objects": 1233,
+    "packed_images": 30,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S32b",
+    "bytes": 548023645
+  },
+  {
+    "id": "S33",
+    "stage": "S33",
+    "role": "窗外视差与叶影",
+    "package": "ShotHistory",
+    "file": "scenes/S33.blend",
+    "objects": 1233,
+    "packed_images": 34,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S33",
+    "bytes": 557370898
+  },
+  {
+    "id": "S34",
+    "stage": "S34",
+    "role": "玻璃透射与反射",
+    "package": "ShotHistory",
+    "file": "scenes/S34.blend",
+    "objects": 1234,
+    "packed_images": 35,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S34",
+    "bytes": 566062526
+  },
+  {
+    "id": "S35",
+    "stage": "S35",
+    "role": "车内材料分区",
+    "package": "ShotHistory",
+    "file": "scenes/S35.blend",
+    "objects": 1249,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S35",
+    "bytes": 576838916
+  },
+  {
+    "id": "S36",
+    "stage": "S36",
+    "role": "随身配饰装配",
+    "package": "ShotHistory",
+    "file": "scenes/S36.blend",
+    "objects": 1265,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S36",
+    "bytes": 692448659
+  },
+  {
+    "id": "S37",
+    "stage": "S37",
+    "role": "逆光发束精修",
+    "package": "ShotHistory",
+    "file": "scenes/S37.blend",
+    "objects": 1265,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S37",
+    "bytes": 708555053
+  },
+  {
+    "id": "S38",
+    "stage": "S38",
+    "role": "耳线可读性与补光",
+    "package": "ShotHistory",
+    "file": "scenes/S38.blend",
+    "objects": 1267,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S38",
+    "bytes": 708576893
+  },
+  {
+    "id": "S39",
+    "stage": "S39",
+    "role": "基础色彩变换",
+    "package": "ShotHistory",
+    "file": "scenes/S39.blend",
+    "objects": 1267,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S39",
+    "bytes": 708743113
+  },
+  {
+    "id": "S40",
+    "stage": "S40",
+    "role": "连续低成本预演",
+    "package": "ShotHistory",
+    "file": "scenes/S40.blend",
+    "objects": 1267,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S40",
+    "bytes": 708743113
+  },
+  {
+    "id": "S41",
+    "stage": "S41",
+    "role": "景深与快门子帧",
+    "package": "ShotHistory",
+    "file": "scenes/S41.blend",
+    "objects": 1267,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": false,
+    "restore_command": "python3 restore.py S41",
+    "bytes": 708762526
+  },
+  {
+    "id": "S42",
+    "stage": "S42",
+    "role": "试渲与生产源冻结",
+    "package": "ShotLite",
+    "file": "scenes/S42_Main.blend",
+    "objects": 1267,
+    "packed_images": 41,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "CYCLES",
+    "direct": true,
+    "restore_command": null,
+    "bytes": 708763582
+  },
+  {
+    "id": "S44",
+    "stage": "S44",
+    "role": "分轨声音设计",
+    "package": "ShotLite",
+    "file": "scenes/S44_Audio.blend",
+    "objects": 1,
+    "packed_images": 0,
+    "interval": [
+      1,
+      192
+    ],
+    "camera": "Camera",
+    "engine": "BLENDER_EEVEE",
+    "direct": true,
+    "restore_command": null,
+    "bytes": 76475
+  },
+  {
+    "id": "S46",
+    "stage": "S46",
+    "role": "白模前奏分支",
+    "package": "ShotLite",
+    "file": "scenes/S46_Prelude.blend",
+    "objects": 1267,
+    "packed_images": 41,
+    "interval": [
+      1,
+      288
+    ],
+    "camera": "夏日 | 低机位",
+    "engine": "BLENDER_WORKBENCH",
+    "direct": false,
+    "restore_command": "python3 restore.py S46",
+    "bytes": 724278345
+  }
+]

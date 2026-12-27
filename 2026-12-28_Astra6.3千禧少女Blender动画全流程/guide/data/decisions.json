@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "D001",
+    "group": 1,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "目标仅限定时代、主角与三维媒介",
+    "result": "从五组生活场景提取共性，地点保持开放"
+  },
+  {
+    "id": "D002",
+    "group": 1,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "场景元素过多",
+    "result": "优先提取人物的夏季行为、发型与姿态"
+  },
+  {
+    "id": "D003",
+    "group": 1,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "风格参考与动作来源不同",
+    "result": "将环境光色和车窗构图分开记录"
+  },
+  {
+    "id": "D004",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "首次方案同时固定人物、事件与机位",
+    "result": "撤回组合结论，拆成独立设计变量"
+  },
+  {
+    "id": "D005",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "缺少可比较证据",
+    "result": "从单件裙装建立可分层参考板"
+  },
+  {
+    "id": "D006",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "发型剪影待筛选",
+    "result": "比较齐颌、低扎、松髻，保留低髻方向"
+  },
+  {
+    "id": "D007",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "组合尚未验证",
+    "result": "以低髻搭配飞袖碎花裙，仅评估剪影"
+  },
+  {
+    "id": "D008",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "腰部强调待判定",
+    "result": "仅切换红色腰带并固定其余条件"
+  },
+  {
+    "id": "D009",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "场所未定",
+    "result": "比较室内和院落，保留机位自由度"
+  },
+  {
+    "id": "D010",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "室内外层次不清",
+    "result": "隐藏人物，从室内检查门洞、庭院光比与景深"
+  },
+  {
+    "id": "D011",
+    "group": 1,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "反向布局待核实",
+    "result": "从庭院反看室内，二维反打只作空间假设"
+  },
+  {
+    "id": "D012",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "继承资产含多余部件",
+    "result": "只取基础人体、骨架与皮肤，剥离后追查残余绑定"
+  },
+  {
+    "id": "D013",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "既有角色风格偏移",
+    "result": "保留皮肤和可编辑性，分离原始形态影响"
+  },
+  {
+    "id": "D014",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "身体比例待比较",
+    "result": "固定焦距做六向体型比较，冻结五官"
+  },
+  {
+    "id": "D015",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "手臂相对偏长",
+    "result": "先试总长变化，分段长度另测"
+  },
+  {
+    "id": "D016",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "颅面轮廓未定",
+    "result": "先定头颅与下颌范围，暂时继承五官"
+  },
+  {
+    "id": "D017",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "脸颊转折过强",
+    "result": "调整颊颌过渡并保留全脸复测"
+  },
+  {
+    "id": "D018",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "眉眼区域受压",
+    "result": "眉骨、眼窝与眼型同时改动导致归因不足，后续拆测"
+  },
+  {
+    "id": "D019",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "鼻部深度难从正面判断",
+    "result": "用同尺度侧面约束山根和鼻尖"
+  },
+  {
+    "id": "D020",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "嘴角带默认笑意",
+    "result": "恢复中立口角，为疲倦表情留出幅度"
+  },
+  {
+    "id": "D021",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "缺少全局基准",
+    "result": "并列原始体模和当前整脸"
+  },
+  {
+    "id": "D022",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "局部修正未改善正面",
+    "result": "将整体正脸辨识度设为复选条件"
+  },
+  {
+    "id": "D023",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "整改目标未明确",
+    "result": "分列可观测偏差、候选变量与目标，暂不定型"
+  },
+  {
+    "id": "D024",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "整轮改动已输出比较页",
+    "result": "仅记录试验完成，造型仍待确认"
+  },
+  {
+    "id": "D025",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "小幅修正无效",
+    "result": "重设写实度和理想化程度的比较范围"
+  },
+  {
+    "id": "D026",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "半写实方向入选",
+    "result": "扩大面部变化范围，保护身体与材质"
+  },
+  {
+    "id": "D027",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "刘海遮挡眉弓",
+    "result": "无发灰模分离骨性转折"
+  },
+  {
+    "id": "D028",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "额头与眼窝不连续",
+    "result": "锁定眉骨，平滑上中面过渡"
+  },
+  {
+    "id": "D029",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "颊颌调整效果不稳定",
+    "result": "结束局部连续试错，转完整参数审计"
+  },
+  {
+    "id": "D030",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "继承项混入当前调整",
+    "result": "以原生 G8F 零点统计非默认项，本次计数 111"
+  },
+  {
+    "id": "D031",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "需要交接可编辑状态",
+    "result": "保留活动工程与可操作的形变滑块"
+  },
+  {
+    "id": "D032",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "滑块不可用",
+    "result": "同时定位失效睫毛绑定和原骨架隐藏"
+  },
+  {
+    "id": "D033",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "失效记录已定位",
+    "result": "清除孤立引用，恢复骨架选择并往返测试嘴宽"
+  },
+  {
+    "id": "D034",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "活动状态发生外部修改",
+    "result": "将 15 项手调差异纳入新基线，禁止旧值回写"
+  },
+  {
+    "id": "D035",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "造型基准变化",
+    "result": "复用同发型和窗光，转入眼部专项"
+  },
+  {
+    "id": "D036",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "眼部失真来源不明",
+    "result": "拆分眼球位置、眼睑遮挡、开度和视轴"
+  },
+  {
+    "id": "D037",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "球体关系未稳定",
+    "result": "锁定外轮廓，先调眼球与眼窝关系"
+  },
+  {
+    "id": "D038",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "纵向暴露过多",
+    "result": "保留横向宽度，减小眼裂高度"
+  },
+  {
+    "id": "D039",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "内外眦走势偏差",
+    "result": "固定球体和开度后校正眼角"
+  },
+  {
+    "id": "D040",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "眼睑包覆不足",
+    "result": "检查睁眼遮挡与闭眼合缝"
+  },
+  {
+    "id": "D041",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "眼褶过于均匀",
+    "result": "向内眦渐收，比较皮肤明暗与几何转折"
+  },
+  {
+    "id": "D042",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "黑眼区比例失衡",
+    "result": "分别调虹膜大小及瞳孔占比"
+  },
+  {
+    "id": "D043",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "注视过近",
+    "result": "后移汇聚目标，动态回神单独设计"
+  },
+  {
+    "id": "D044",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "头身风格不一致",
+    "result": "恢复全身视图，复查肩线与肌肉细节"
+  },
+  {
+    "id": "D045",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "比例试验达到约 7.02 头身",
+    "result": "限定为该版记录，接手后重新测量"
+  },
+  {
+    "id": "D046",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "肌骨转折偏硬",
+    "result": "固定大比例，软化肘膝腕踝过渡"
+  },
+  {
+    "id": "D047",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "肩颈背部轮廓不连续",
+    "result": "修静态曲面，保留骨长及时序独立控制"
+  },
+  {
+    "id": "D048",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "眼部精修后整脸仍未通过",
+    "result": "增加同尺度、含眉睫的全脸复测"
+  },
+  {
+    "id": "D049",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "参数数量口径不同",
+    "result": "分列活动值、保存值、库索引和可调项"
+  },
+  {
+    "id": "D050",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "面部缺少眉睫信息",
+    "result": "补眉毛方向和随动睫毛，保护活动参数"
+  },
+  {
+    "id": "D051",
+    "group": 1,
+    "stage": "S03",
+    "status": "常规结束",
+    "condition": "旧发型实现停用",
+    "result": "保留当前脸与眉睫，仅继承低髻轮廓"
+  },
+  {
+    "id": "D052",
+    "group": 2,
+    "stage": "S04",
+    "status": "常规结束",
+    "condition": "造型接续缺少设计依据",
+    "result": "回查参考板与试戴，区分保留意图和撤销资产"
+  },
+  {
+    "id": "D053",
+    "group": 2,
+    "stage": "S04",
+    "status": "常规结束",
+    "condition": "发型生成易夹带人体",
+    "result": "使用独立六向发型参考，剔除头颈几何"
+  },
+  {
+    "id": "D054",
+    "group": 2,
+    "stage": "S04",
+    "status": "常规结束",
+    "condition": "代理表面呈束状外壳",
+    "result": "仅用于分区和体积，规划可控曲线"
+  },
+  {
+    "id": "D055",
+    "group": 2,
+    "stage": "S04",
+    "status": "常规结束",
+    "condition": "佩戴后刘海偏厚",
+    "result": "先用九向图确认头围、耳侧与后颈"
+  },
+  {
+    "id": "D056",
+    "group": 2,
+    "stage": "S04",
+    "status": "常规结束",
+    "condition": "前发遮挡眉眼",
+    "result": "冻结后脑和髻，替换前发并校对鬓角"
+  },
+  {
+    "id": "D057",
+    "group": 2,
+    "stage": "S04",
+    "status": "常规结束",
+    "condition": "后发流向不连续",
+    "result": "按分区重建发束并移除多余夹件，采用原生曲线"
+  },
+  {
+    "id": "D058",
+    "group": 2,
+    "stage": "S05",
+    "status": "常规结束",
+    "condition": "发丝需要跟随头部",
+    "result": "绑定 46992 根曲线，动态滞后留给自由端"
+  },
+  {
+    "id": "D059",
+    "group": 2,
+    "stage": "S06",
+    "status": "常规结束",
+    "condition": "发色随光向变化",
+    "result": "柔光、侧光、暖逆光三组验证"
+  },
+  {
+    "id": "D060",
+    "group": 2,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "服装进入复选",
+    "result": "回查原裙装板，保留替换选项"
+  },
+  {
+    "id": "D061",
+    "group": 2,
+    "stage": "S02",
+    "status": "常规结束",
+    "condition": "背面缺少参考",
+    "result": "单件设计标注推定区域，暂缓缝合"
+  },
+  {
+    "id": "D062",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "场所和动作尚未稳定",
+    "result": "将空间与姿态求解排在服装模拟前"
+  },
+  {
+    "id": "D063",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "照片事件提案未采用",
+    "result": "停止按该叙事生产"
+  },
+  {
+    "id": "D064",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "构图空间不足",
+    "result": "分四批扩展到 16 个候选，等待筛选"
+  },
+  {
+    "id": "D065",
+    "group": 2,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "候选偏离光色与姿态",
+    "result": "回到初始五组参考，重提取约束"
+  },
+  {
+    "id": "D066",
+    "group": 2,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "参考生成能力待确认",
+    "result": "分离工具可用性与素材选择"
+  },
+  {
+    "id": "D067",
+    "group": 2,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "构图探索受限",
+    "result": "只锁定风格，放开动作、地点和机位"
+  },
+  {
+    "id": "D068",
+    "group": 2,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "新增四个方向",
+    "result": "保留车窗候选供机位、服装及合景核对"
+  },
+  {
+    "id": "D069",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "天台晚霞方案试验",
+    "result": "保留为对照，停止该分支深化"
+  },
+  {
+    "id": "D070",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "车窗方向确定",
+    "result": "保留积云、耳机和书，旧裙装降为备选"
+  },
+  {
+    "id": "D071",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "初版局部构图贴合",
+    "result": "34 mm 试镜后增加俯视和侧视检查"
+  },
+  {
+    "id": "D072",
+    "group": 2,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "座椅随人物旋转约 50°",
+    "result": "恢复车壁与长椅关系，解除以空间变形拟合取景的做法"
+  },
+  {
+    "id": "D073",
+    "group": 2,
+    "stage": "S01",
+    "status": "常规结束",
+    "condition": "车厢尺寸缺失",
+    "result": "分别采集布局照片、工程图与规格数据"
+  },
+  {
+    "id": "D074",
+    "group": 2,
+    "stage": "S07",
+    "status": "缺末答",
+    "condition": "沿窗长椅白模有四视图",
+    "result": "记录可查产物，缺少结束确认"
+  },
+  {
+    "id": "D075",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "外部姿态已更新",
+    "result": "以接手快照和三视图为准，外部过程未记录"
+  },
+  {
+    "id": "D076",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "角色缺少支撑",
+    "result": "固定脚底、坐垫和靠背边界"
+  },
+  {
+    "id": "D077",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "旧姿态累积变形",
+    "result": "清姿后按支撑链重解，另查睡眠状态"
+  },
+  {
+    "id": "D078",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "坐姿比例疑似异常",
+    "result": "先核对站立身高与形变来源"
+  },
+  {
+    "id": "D079",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "透视与体型混淆",
+    "result": "在相同正交尺度比较站立、自然坐与车内坐"
+  },
+  {
+    "id": "D080",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "站姿比例通过初筛",
+    "result": "优先修正坐姿，保留身体基线"
+  },
+  {
+    "id": "D081",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "靠坐缺少放松",
+    "result": "骨盆适量前滑，重分配靠背支撑"
+  },
+  {
+    "id": "D082",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "单一头身比不足",
+    "result": "拆分头高、躯干和腿长，约束总高"
+  },
+  {
+    "id": "D083",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "总高约 166 cm",
+    "result": "少量参数生成首批比例候选"
+  },
+  {
+    "id": "D084",
+    "group": 3,
+    "stage": "S07",
+    "status": "中断",
+    "condition": "初选试装未完成",
+    "result": "保留候选，不写入定版状态"
+  },
+  {
+    "id": "D085",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "比例差异过小",
+    "result": "扩大候选间距以区分理想化程度"
+  },
+  {
+    "id": "D086",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "四组比例需对齐",
+    "result": "固定正交倍率比较站姿与坐姿"
+  },
+  {
+    "id": "D087",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "保留两组车内候选",
+    "result": "分别重解接触后在同机位比较"
+  },
+  {
+    "id": "D088",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "体型 D 入选",
+    "result": "锁定分段比例，恢复书本并调整上身"
+  },
+  {
+    "id": "D089",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "下半身姿态通过",
+    "result": "仅调上身与手指，复装低髻检查遮挡"
+  },
+  {
+    "id": "D090",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "右上臂紧张",
+    "result": "固定肩部与书面手点，求自然肘位"
+  },
+  {
+    "id": "D091",
+    "group": 3,
+    "stage": "S07",
+    "status": "中断",
+    "condition": "惊醒事件已定义",
+    "result": "保存下坠、惊醒、迟滞节拍，实施待续"
+  },
+  {
+    "id": "D092",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "需要检验动作时间",
+    "result": "建立 8 秒、24 fps 有声预演，区分正式分轨"
+  },
+  {
+    "id": "D093",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "身体回正过早同步视线",
+    "result": "保留身体，延后眉眼和焦点恢复"
+  },
+  {
+    "id": "D094",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "机位尚无实测",
+    "result": "按 9∶16 参考估算起始焦距，等待试拍"
+  },
+  {
+    "id": "D095",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "现场机位已修改",
+    "result": "接收保存的 45 mm 竖幅并叠加轻微呼吸"
+  },
+  {
+    "id": "D096",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "总臂长难解释视觉比例",
+    "result": "同时记录躯干、上臂和前臂"
+  },
+  {
+    "id": "D097",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "早期缩臂受手锚限制",
+    "result": "记录不可达帧，禁止与独立分段试验混用"
+  },
+  {
+    "id": "D098",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "界面未列出臂长控制",
+    "result": "回查资产库、索引和加载范围"
+  },
+  {
+    "id": "D099",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "独立形变包未装入角色",
+    "result": "确认资源存在，区分未安装与未加载"
+  },
+  {
+    "id": "D100",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "缺少独立分段控制",
+    "result": "追加上下臂 DSON 变形，在副本测联动和归零"
+  },
+  {
+    "id": "D101",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "正式比例需要复测",
+    "result": "三组参数保持手点不变，重新比较站姿与车内坐姿"
+  },
+  {
+    "id": "D102",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "臂长组合 F 入选",
+    "result": "上臂 25.50 cm、前臂 23.00 cm，整段复查腕锚和皮肤接触"
+  },
+  {
+    "id": "D103",
+    "group": 3,
+    "stage": "S07",
+    "status": "常规结束",
+    "condition": "动作基线稳定",
+    "result": "优先处理主镜可见版型"
+  },
+  {
+    "id": "D104",
+    "group": 3,
+    "stage": "S08",
+    "status": "常规结束",
+    "condition": "旧裙装与读书靠坐不匹配",
+    "result": "保留发型，重新筛选衣装"
+  },
+  {
+    "id": "D105",
+    "group": 3,
+    "stage": "S08",
+    "status": "常规结束",
+    "condition": "六套候选需比较",
+    "result": "使用熟睡 F088 固定姿态，仅比较色块与剪影"
+  },
+  {
+    "id": "D106",
+    "group": 3,
+    "stage": "S08",
+    "status": "常规结束",
+    "condition": "首套实装",
+    "result": "制作浅色上衣与牛仔裤，比较站姿、坐姿和竖幅"
+  },
+  {
+    "id": "D107",
+    "group": 3,
+    "stage": "S08",
+    "status": "常规结束",
+    "condition": "服装局部问题",
+    "result": "分项修正放量、腰头、褶皱和穿插"
+  },
+  {
+    "id": "D108",
+    "group": 3,
+    "stage": "S08",
+    "status": "常规结束",
+    "condition": "合景仍偏离参考",
+    "result": "暂停局部返修，优先恢复镜头、窗景与光影"
+  },
+  {
+    "id": "D109",
+    "group": 3,
+    "stage": "S09",
+    "status": "中断",
+    "condition": "试拍执行中止",
+    "result": "续作前检查遗留任务和有效产物"
+  },
+  {
+    "id": "D110",
+    "group": 3,
+    "stage": "S09",
+    "status": "常规结束",
+    "condition": "构图与树影来自不同选项",
+    "result": "组合低机位和叶片投影，采用 44 mm"
+  },
+  {
+    "id": "D111",
+    "group": 3,
+    "stage": "S09",
+    "status": "常规结束",
+    "condition": "车窗年代感不足",
+    "result": "同机位比较框厚和表面磨损"
+  },
+  {
+    "id": "D112",
+    "group": 3,
+    "stage": "S09",
+    "status": "常规结束",
+    "condition": "低机位放大肩颈间距",
+    "result": "分开评估姿态和解剖长度"
+  },
+  {
+    "id": "D113",
+    "group": 3,
+    "stage": "S09",
+    "status": "常规结束",
+    "condition": "肩颈偏差来源不明",
+    "result": "独立角色做四组测试，固定腕锚"
+  },
+  {
+    "id": "D114",
+    "group": 3,
+    "stage": "S09",
+    "status": "常规结束",
+    "condition": "浅睡仍有主动支撑",
+    "result": "联动胸廓和颈椎，建立浅睡端点"
+  },
+  {
+    "id": "D115",
+    "group": 3,
+    "stage": "S09",
+    "status": "常规结束",
+    "condition": "需要进一步下沉",
+    "result": "加重垂首并让前发避开侧脸，建立深睡端点"
+  },
+  {
+    "id": "D116",
+    "group": 3,
+    "stage": "S10",
+    "status": "常规结束",
+    "condition": "两种姿态均有用途",
+    "result": "分别作为浅睡和深睡时刻，沿用深睡前发"
+  },
+  {
+    "id": "D117",
+    "group": 3,
+    "stage": "S10",
+    "status": "常规结束",
+    "condition": "头部动作已定",
+    "result": "增加胸廓呼吸与肢体传递"
+  },
+  {
+    "id": "D118",
+    "group": 3,
+    "stage": "S10",
+    "status": "常规结束",
+    "condition": "右臂支撑不连续",
+    "result": "联合修正前臂、手掌和书本"
+  },
+  {
+    "id": "D119",
+    "group": 3,
+    "stage": "S10",
+    "status": "常规结束",
+    "condition": "左臂支撑未解",
+    "result": "保持右侧，令左手落座"
+  },
+  {
+    "id": "D120",
+    "group": 3,
+    "stage": "S10",
+    "status": "常规结束",
+    "condition": "支撑暂时通过",
+    "result": "恢复试装，检查新镜位下的肩线和前景"
+  },
+  {
+    "id": "D121",
+    "group": 3,
+    "stage": "S11",
+    "status": "常规结束",
+    "condition": "旧衣剪影不适配",
+    "result": "固定镜位和睡姿，扩展九套候选"
+  },
+  {
+    "id": "D122",
+    "group": 3,
+    "stage": "S11",
+    "status": "常规结束",
+    "condition": "绿色上衣入选",
+    "result": "露出手臂，保留连续树影接收面"
+  },
+  {
+    "id": "D123",
+    "group": 3,
+    "stage": "S11",
+    "status": "常规结束",
+    "condition": "组合细节未定",
+    "result": "将单一方向拆成四种颜色、印花、五金与版型组合"
+  },
+  {
+    "id": "D124",
+    "group": 3,
+    "stage": "S11",
+    "status": "常规结束",
+    "condition": "生产衣装确认",
+    "result": "组合 A4 版型、A1 色彩印花与 A3 五金，配饰后置"
+  },
+  {
+    "id": "D125",
+    "group": 3,
+    "stage": "S11",
+    "status": "常规结束",
+    "condition": "静态布性待检",
+    "result": "独立复核肩带、胸腰堆褶和裤管垂坠"
+  },
+  {
+    "id": "D126",
+    "group": 3,
+    "stage": "S12",
+    "status": "常规结束",
+    "condition": "首次全段模拟",
+    "result": "肩带修正后运行，记录计算后端要求和未决颈长问题"
+  },
+  {
+    "id": "D127",
+    "group": 4,
+    "stage": "S12",
+    "status": "常规结束",
+    "condition": "进入肩颈专项",
+    "result": "核对旧衣与未决问题，限定为诊断和样片范围"
+  },
+  {
+    "id": "D128",
+    "group": 4,
+    "stage": "S12",
+    "status": "中断",
+    "condition": "剖切要求发生变化",
+    "result": "等待靠背与分色条件补全"
+  },
+  {
+    "id": "D129",
+    "group": 4,
+    "stage": "S12",
+    "status": "常规结束",
+    "condition": "支撑关系需要分层检查",
+    "result": "输出侧向分色剖切，确认座面与靠背"
+  },
+  {
+    "id": "D130",
+    "group": 4,
+    "stage": "S12",
+    "status": "常规结束",
+    "condition": "颈部在醒后显长",
+    "result": "区分静态颈长和动态上拔"
+  },
+  {
+    "id": "D131",
+    "group": 4,
+    "stage": "S12",
+    "status": "常规结束",
+    "condition": "长度与厚度影响混杂",
+    "result": "对照原长、缩短 5%、10%、15% 及加厚组合"
+  },
+  {
+    "id": "D132",
+    "group": 4,
+    "stage": "S13",
+    "status": "常规结束",
+    "condition": "颈长与局部体积确定",
+    "result": "选 74.73 mm，加入阻尼响应和腕部逆解，标记旧衣风险"
+  },
+  {
+    "id": "D133",
+    "group": 4,
+    "stage": "S13",
+    "status": "常规结束",
+    "condition": "次级运动相互影响",
+    "result": "区分惯性、风、自主运动和接触，先处理影响衣料的书"
+  },
+  {
+    "id": "D134",
+    "group": 4,
+    "stage": "S14",
+    "status": "常规结束",
+    "condition": "纸页受力不对称",
+    "result": "左右各三页活动，限制指下抬升，保留自由页幅度"
+  },
+  {
+    "id": "D135",
+    "group": 4,
+    "stage": "S15",
+    "status": "常规结束",
+    "condition": "肩颈与封皮已更新",
+    "result": "带书、座面及靠背重算服装，另做渲染表面复查"
+  },
+  {
+    "id": "D136",
+    "group": 4,
+    "stage": "S15",
+    "status": "常规结束",
+    "condition": "新增头部资料",
+    "result": "允许头部参数和贴图进入试验，冻结身体与动作"
+  },
+  {
+    "id": "D137",
+    "group": 4,
+    "stage": "S16",
+    "status": "常规结束",
+    "condition": "头形候选对照",
+    "result": "五种头形只作用于头部区域"
+  },
+  {
+    "id": "D138",
+    "group": 4,
+    "stage": "S17",
+    "status": "常规结束",
+    "condition": "首轮头形暂选 D",
+    "result": "细调 14 项，保留候选性质"
+  },
+  {
+    "id": "D139",
+    "group": 4,
+    "stage": "S18",
+    "status": "常规结束",
+    "condition": "初版材质统一",
+    "result": "无发特写与主镜并查，记录材质来源版本"
+  },
+  {
+    "id": "D140",
+    "group": 4,
+    "stage": "S18",
+    "status": "常规结束",
+    "condition": "头形判断缺少发际线",
+    "result": "暂停头形修改，恢复低髻和投影"
+  },
+  {
+    "id": "D141",
+    "group": 4,
+    "stage": "S19",
+    "status": "常规结束",
+    "condition": "新头形与旧发根偏移",
+    "result": "重定位已有曲线并做静态试戴"
+  },
+  {
+    "id": "D142",
+    "group": 4,
+    "stage": "S20",
+    "status": "常规结束",
+    "condition": "后脑体积过厚",
+    "result": "曲线由 46992 减至 30000"
+  },
+  {
+    "id": "D143",
+    "group": 4,
+    "stage": "S20",
+    "status": "常规结束",
+    "condition": "减量后髻心透光",
+    "result": "进一步降至 24900 根并局部补遮挡"
+  },
+  {
+    "id": "D144",
+    "group": 4,
+    "stage": "S20",
+    "status": "常规结束",
+    "condition": "自由端范围待定",
+    "result": "主体随头，末端单独解算"
+  },
+  {
+    "id": "D145",
+    "group": 4,
+    "stage": "S21",
+    "status": "常规结束",
+    "condition": "额前与耳前过于刚性",
+    "result": "设置 11 条引导，双机位核对遮挡"
+  },
+  {
+    "id": "D146",
+    "group": 4,
+    "stage": "S21",
+    "status": "常规结束",
+    "condition": "后颈与髻外围缺少滞后",
+    "result": "追加 4 条引导，复核颈部净距"
+  },
+  {
+    "id": "D147",
+    "group": 4,
+    "stage": "S21",
+    "status": "常规结束",
+    "condition": "执行环境切换",
+    "result": "将待完成静帧转后台，暂记待取回"
+  },
+  {
+    "id": "D148",
+    "group": 4,
+    "stage": "S21",
+    "status": "常规结束",
+    "condition": "恢复执行",
+    "result": "确认四张预览已回收，保持造型版本"
+  },
+  {
+    "id": "D149",
+    "group": 4,
+    "stage": "S21",
+    "status": "常规结束",
+    "condition": "外部材质尚未稳定",
+    "result": "暂停材质更新，保留当前动画用于脸型比较"
+  },
+  {
+    "id": "D150",
+    "group": 4,
+    "stage": "S22",
+    "status": "常规结束",
+    "condition": "第二轮头形复选",
+    "result": "五组头形在自然、熟睡、惊醒三态比较"
+  },
+  {
+    "id": "D151",
+    "group": 4,
+    "stage": "S22",
+    "status": "常规结束",
+    "condition": "轮廓与五官分属不同候选",
+    "result": "组合 C 轮廓与 E 眉眼鼻部，同时保留两端"
+  },
+  {
+    "id": "D152",
+    "group": 4,
+    "stage": "S22",
+    "status": "中断",
+    "condition": "比较条件待更正",
+    "result": "停止沿用缺少发型的评估条件"
+  },
+  {
+    "id": "D153",
+    "group": 4,
+    "stage": "S22",
+    "status": "常规结束",
+    "condition": "正式复判条件明确",
+    "result": "三种造型均以材质和头发完成三态试镜"
+  },
+  {
+    "id": "D154",
+    "group": 4,
+    "stage": "S23",
+    "status": "常规结束",
+    "condition": "组合头形入选",
+    "result": "修正眼睑、鼻翼和嘴唇，降低预览成本"
+  },
+  {
+    "id": "D155",
+    "group": 4,
+    "stage": "S23",
+    "status": "常规结束",
+    "condition": "阶段性交接",
+    "result": "保存 F112 单张 1K 主镜，转合景评估"
+  },
+  {
+    "id": "D156",
+    "group": 5,
+    "stage": "S23",
+    "status": "常规结束",
+    "condition": "主镜与参考存在光色差",
+    "result": "先对照整体画幅，保持人物局部可独立处理"
+  },
+  {
+    "id": "D157",
+    "group": 5,
+    "stage": "S24",
+    "status": "常规结束",
+    "condition": "光色方案筛选",
+    "result": "三组灯光各比较闭眼和睁眼"
+  },
+  {
+    "id": "D158",
+    "group": 5,
+    "stage": "S24",
+    "status": "常规结束",
+    "condition": "采用 B 光与 A 天空",
+    "result": "分别调整投影和逆光，窗景资产仍可替换"
+  },
+  {
+    "id": "D159",
+    "group": 5,
+    "stage": "S24",
+    "status": "常规结束",
+    "condition": "前臂成为高可见区域",
+    "result": "提前处理手臂和手部"
+  },
+  {
+    "id": "D160",
+    "group": 5,
+    "stage": "S24",
+    "status": "常规结束",
+    "condition": "肘腕偏差来源未明",
+    "result": "只读比较站姿与坐姿"
+  },
+  {
+    "id": "D161",
+    "group": 5,
+    "stage": "S24",
+    "status": "常规结束",
+    "condition": "同一区域存在多类偏差",
+    "result": "分成基础形体、骨骼弯曲和支撑姿态"
+  },
+  {
+    "id": "D162",
+    "group": 5,
+    "stage": "S25",
+    "status": "常规结束",
+    "condition": "站姿轮廓需调整",
+    "result": "用七项形变修正肘腕、掌背和手指，锁定臂长"
+  },
+  {
+    "id": "D163",
+    "group": 5,
+    "stage": "S26",
+    "status": "常规结束",
+    "condition": "坐姿关节修正未生效",
+    "result": "两帧临时求值后再扩展全段"
+  },
+  {
+    "id": "D164",
+    "group": 5,
+    "stage": "S26",
+    "status": "常规结束",
+    "condition": "动态修正接入",
+    "result": "验证 40 项 JCM 权重，骨骼姿态矩阵保持不变"
+  },
+  {
+    "id": "D165",
+    "group": 5,
+    "stage": "S26",
+    "status": "常规结束",
+    "condition": "全幅回放暴露手势张力",
+    "result": "转查拇指、四指平行和左腕支撑"
+  },
+  {
+    "id": "D166",
+    "group": 5,
+    "stage": "S27",
+    "status": "常规结束",
+    "condition": "静态受力修正",
+    "result": "右手落页，左腕撑座，保护关节修正"
+  },
+  {
+    "id": "D167",
+    "group": 5,
+    "stage": "S27",
+    "status": "常规结束",
+    "condition": "手势进入正式光照",
+    "result": "复核接触影、轮廓和近景肤质"
+  },
+  {
+    "id": "D168",
+    "group": 5,
+    "stage": "S28",
+    "status": "常规结束",
+    "condition": "双手微动作",
+    "result": "右手先抓、左手后撑，左掌未增加软组织模拟"
+  },
+  {
+    "id": "D169",
+    "group": 5,
+    "stage": "S29",
+    "status": "常规结束",
+    "condition": "手势锁定",
+    "result": "分别调整皮肤微纹、关节色差、血管和甲面"
+  },
+  {
+    "id": "D170",
+    "group": 5,
+    "stage": "S29",
+    "status": "常规结束",
+    "condition": "反射层次不清",
+    "result": "保留血管强度，分开处理前臂与手背反射"
+  },
+  {
+    "id": "D171",
+    "group": 5,
+    "stage": "S29",
+    "status": "常规结束",
+    "condition": "材质源包含二维合成结果",
+    "result": "仅以三维节点和有效接口作为迁移依据"
+  },
+  {
+    "id": "D172",
+    "group": 5,
+    "stage": "S30",
+    "status": "常规结束",
+    "condition": "驱动目标缺失",
+    "result": "先修眼部控制与纹理定位，保护可用口腔引用"
+  },
+  {
+    "id": "D173",
+    "group": 5,
+    "stage": "S31",
+    "status": "常规结束",
+    "condition": "迁移区域限定",
+    "result": "仅装入素颜面部皮肤，保护手部、形变、JCM 和动画"
+  },
+  {
+    "id": "D174",
+    "group": 5,
+    "stage": "S31",
+    "status": "常规结束",
+    "condition": "面部出现白点",
+    "result": "暂时关闭白色毳毛，与皮脂和噪点分离测试"
+  },
+  {
+    "id": "D175",
+    "group": 5,
+    "stage": "S31",
+    "status": "中断",
+    "condition": "毳毛三方案未完成",
+    "result": "保留既有配置，诊断开关不写为定版"
+  },
+  {
+    "id": "D176",
+    "group": 5,
+    "stage": "S31",
+    "status": "常规结束",
+    "condition": "正式景别弱化面部微细节",
+    "result": "资源转向服装结构和车厢"
+  },
+  {
+    "id": "D177",
+    "group": 5,
+    "stage": "S32",
+    "status": "常规结束",
+    "condition": "渲染厚度引入右腋交叉",
+    "result": "保留布料缓存，单列风险，优先完善胸片和扣件"
+  },
+  {
+    "id": "D178",
+    "group": 5,
+    "stage": "S32",
+    "status": "常规结束",
+    "condition": "胸片缺少实体结构",
+    "result": "按 UV 与扣杆添加 11 件随动结构，需查子帧拓扑"
+  },
+  {
+    "id": "D179",
+    "group": 5,
+    "stage": "S32",
+    "status": "常规结束",
+    "condition": "人物和服装暂时冻结",
+    "result": "转查窗景层次、速度、玻璃与车内表面"
+  },
+  {
+    "id": "D180",
+    "group": 5,
+    "stage": "S33",
+    "status": "常规结束",
+    "condition": "天空候选受人物亮度干扰",
+    "result": "空车比较三组云形及运动"
+  },
+  {
+    "id": "D181",
+    "group": 5,
+    "stage": "S33",
+    "status": "常规结束",
+    "condition": "多层景物合并",
+    "result": "设置树、植被、远山和云的独立速度，空车全段查重复"
+  },
+  {
+    "id": "D182",
+    "group": 5,
+    "stage": "S33",
+    "status": "常规结束",
+    "condition": "恢复角色",
+    "result": "检查云峰切头以及树影和窗景运动关系"
+  },
+  {
+    "id": "D183",
+    "group": 5,
+    "stage": "S33",
+    "status": "常规结束",
+    "condition": "脸部亮度跳变",
+    "result": "微调云峰和树影节奏，保留四层速度，复测 F106–118"
+  },
+  {
+    "id": "D184",
+    "group": 5,
+    "stage": "S34",
+    "status": "常规结束",
+    "condition": "窗面缺少独立材质",
+    "result": "空车检查边缘积灰、划痕和透射"
+  },
+  {
+    "id": "D185",
+    "group": 5,
+    "stage": "S34",
+    "status": "常规结束",
+    "condition": "玻璃完成合景",
+    "result": "核对人物反射，定位漆面、金属和座椅问题"
+  },
+  {
+    "id": "D186",
+    "group": 5,
+    "stage": "S35",
+    "status": "常规结束",
+    "condition": "窗框过度锈蚀",
+    "result": "空车重建烤漆与铝框，压低大片锈斑"
+  },
+  {
+    "id": "D187",
+    "group": 5,
+    "stage": "S36",
+    "status": "常规结束",
+    "condition": "车内与配饰连续处理",
+    "result": "完成车厢后装配耳机和发夹，保持低成本预览范围"
+  },
+  {
+    "id": "D188",
+    "group": 5,
+    "stage": "S37",
+    "status": "常规结束",
+    "condition": "发丝缺少分组",
+    "result": "分束后处理鬓发，避开发夹与耳线"
+  },
+  {
+    "id": "D189",
+    "group": 5,
+    "stage": "S37",
+    "status": "常规结束",
+    "condition": "发髻和逆光复核",
+    "result": "保持分组，修散发与右侧亮边"
+  },
+  {
+    "id": "D190",
+    "group": 5,
+    "stage": "S37",
+    "status": "常规结束",
+    "condition": "耳线在亮背景下不连续",
+    "result": "分开检查几何连接、像素宽度和面部曝光"
+  },
+  {
+    "id": "D191",
+    "group": 5,
+    "stage": "S38",
+    "status": "常规结束",
+    "condition": "几何与光照分测",
+    "result": "对照原图、仅修线和三组补光，记录近肩提亮副作用"
+  },
+  {
+    "id": "D192",
+    "group": 5,
+    "stage": "S39",
+    "status": "常规结束",
+    "condition": "中性补光入选",
+    "result": "保留修线和人体链接面光，进入基础色调阶段"
+  },
+  {
+    "id": "D193",
+    "group": 5,
+    "stage": "S40",
+    "status": "常规结束",
+    "condition": "静帧无法判断动态成像",
+    "result": "低成本连续预演检查景深、模糊和颗粒"
+  },
+  {
+    "id": "D194",
+    "group": 5,
+    "stage": "S40",
+    "status": "常规结束",
+    "condition": "生产准备度评估",
+    "result": "登记未覆盖的运动和成像风险，保持试验范围"
+  },
+  {
+    "id": "D195",
+    "group": 5,
+    "stage": "S41",
+    "status": "常规结束",
+    "condition": "快门与随车补偿待选",
+    "result": "三组配对分离光圈、快门和共同位移，保留 F156 警告"
+  },
+  {
+    "id": "D196",
+    "group": 5,
+    "stage": "S42",
+    "status": "常规结束",
+    "condition": "摄影方案 F 确认",
+    "result": "颜色部件采用 DWAA 压缩，数据部件独立检查"
+  },
+  {
+    "id": "D197",
+    "group": 5,
+    "stage": "S42",
+    "status": "常规结束",
+    "condition": "需要远端算力",
+    "result": "仅记录执行环境接入需求，运行时由外部环境提供"
+  },
+  {
+    "id": "D198",
+    "group": 5,
+    "stage": "S42",
+    "status": "中断",
+    "condition": "单帧分辨率尚待修订",
+    "result": "撤销拟定 4K 范围，未据此认定已执行"
+  },
+  {
+    "id": "D199",
+    "group": 5,
+    "stage": "S42",
+    "status": "常规结束",
+    "condition": "远端单帧范围明确",
+    "result": "2K、采样上限 64、GPU OIDN，需区分冷启动"
+  },
+  {
+    "id": "D200",
+    "group": 5,
+    "stage": "S42",
+    "status": "常规结束",
+    "condition": "暖帧仍偏慢",
+    "result": "同进程连测 F110–114，定位场景同步开销"
+  },
+  {
+    "id": "D201",
+    "group": 5,
+    "stage": "S42",
+    "status": "常规结束",
+    "condition": "同步与写盘联合调整",
+    "result": "16 线程和分步输出，另计 PNG 写入"
+  },
+  {
+    "id": "D202",
+    "group": 5,
+    "stage": "S42",
+    "status": "中断",
+    "condition": "细分缓存提案中断",
+    "result": "保留已有缓存，避免引入未验证的子帧变化"
+  },
+  {
+    "id": "D203",
+    "group": 5,
+    "stage": "S43",
+    "status": "常规结束",
+    "condition": "生产范围扩大到完整主段",
+    "result": "沿用已验证缓存，另记作业结束后的资源处理范围"
+  },
+  {
+    "id": "D204",
+    "group": 5,
+    "stage": "S43",
+    "status": "常规结束",
+    "condition": "长任务需要状态跟踪",
+    "result": "分列渲染、回传、异常和资源状态，按半小时检查"
+  },
+  {
+    "id": "D205",
+    "group": 5,
+    "stage": "S43",
+    "status": "巡检",
+    "condition": "首次周期检查",
+    "result": "计算完成 59，接收验证 59"
+  },
+  {
+    "id": "D206",
+    "group": 5,
+    "stage": "S43",
+    "status": "巡检",
+    "condition": "第二次周期检查",
+    "result": "计算完成 108，接收验证 107"
+  },
+  {
+    "id": "D207",
+    "group": 5,
+    "stage": "S43",
+    "status": "巡检",
+    "condition": "第三次周期检查",
+    "result": "计算完成 156，接收验证 155，复现已登记折边警告"
+  },
+  {
+    "id": "D208",
+    "group": 5,
+    "stage": "S43",
+    "status": "常规结束",
+    "condition": "剩余量复核",
+    "result": "计算完成 183，接收验证 182，剩余时间仅作估算"
+  },
+  {
+    "id": "D209",
+    "group": 5,
+    "stage": "S43",
+    "status": "常规结束",
+    "condition": "后台作业结束",
+    "result": "回传完成和关机触发有记录，计费结束缺少独立证明"
+  },
+  {
+    "id": "D210",
+    "group": 5,
+    "stage": "S43",
+    "status": "常规结束",
+    "condition": "生成无声基准",
+    "result": "按 24 fps 连接 192 张显示图，用于后期差异检查"
+  },
+  {
+    "id": "D211",
+    "group": 5,
+    "stage": "S44",
+    "status": "中断",
+    "condition": "声音任务未完成",
+    "result": "保留 F102 轨缝与反应链设计，交付待续"
+  },
+  {
+    "id": "D212",
+    "group": 5,
+    "stage": "S44",
+    "status": "中断",
+    "condition": "执行中断且无新增内容",
+    "result": "维持上一状态，无新增产物"
+  },
+  {
+    "id": "D213",
+    "group": 6,
+    "stage": "S44",
+    "status": "常规结束",
+    "condition": "声音任务恢复",
+    "result": "完成八轨十二片段与有声主段，选取精修样帧"
+  },
+  {
+    "id": "D214",
+    "group": 6,
+    "stage": "S45",
+    "status": "常规结束",
+    "condition": "局部分区试验",
+    "result": "F088、F112、F156 初稿略压天空，后续修订方向"
+  },
+  {
+    "id": "D215",
+    "group": 6,
+    "stage": "S45",
+    "status": "常规结束",
+    "condition": "光比目标修订",
+    "result": "压暗车内、提亮窗外，脸部单独保护"
+  },
+  {
+    "id": "D216",
+    "group": 6,
+    "stage": "S45",
+    "status": "常规结束",
+    "condition": "亮度关系稳定",
+    "result": "仅提高天空蓝色饱和度"
+  },
+  {
+    "id": "D217",
+    "group": 6,
+    "stage": "S45",
+    "status": "常规结束",
+    "condition": "强化冷暖与饱和度",
+    "result": "保护肤色，先限三帧试验"
+  },
+  {
+    "id": "D218",
+    "group": 6,
+    "stage": "S45",
+    "status": "常规结束",
+    "condition": "批处理范围确认",
+    "result": "精修扩至 192 帧，复用原主段混音"
+  },
+  {
+    "id": "D219",
+    "group": 6,
+    "stage": "S46",
+    "status": "常规结束",
+    "condition": "前奏时长修订",
+    "result": "从拟定 8 秒缩至 4 秒，平滑白模接原 8 秒主段"
+  },
+  {
+    "id": "D220",
+    "group": 6,
+    "stage": "S46",
+    "status": "常规结束",
+    "condition": "统一尺寸与时基",
+    "result": "白模输出 1152×2048、24 fps、288 帧"
+  },
+  {
+    "id": "D221",
+    "group": 6,
+    "stage": "S47",
+    "status": "常规结束",
+    "condition": "白模显色合成",
+    "result": "前 96 帧直出，接 20 帧同动作重叠显色，维持总时长"
+  },
+  {
+    "id": "D222",
+    "group": 6,
+    "stage": "S48",
+    "status": "常规结束",
+    "condition": "指定交付版本到位",
+    "result": "独立归档 12 秒、60 fps 文件，保留制作母版和差异记录"
+  }
+]

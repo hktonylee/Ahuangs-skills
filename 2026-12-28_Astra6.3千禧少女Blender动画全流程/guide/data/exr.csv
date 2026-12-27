@@ -1,0 +1,27 @@
+part,compression,width,height,channel_count,channels,matching_frames
+Composite.Combined,DWAA,1152,2048,4,A:half B:half G:half R:half,192
+ViewLayer.Combined,DWAA,1152,2048,4,A:half B:half G:half R:half,192
+ViewLayer.Depth,ZIP,1152,2048,1,Z:float,192
+ViewLayer.Normal,ZIP,1152,2048,3,X:float Y:float Z:float,192
+ViewLayer.Diffuse Direct,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Diffuse Indirect,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Diffuse Color,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Glossy Direct,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Glossy Indirect,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Glossy Color,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Transmission Direct,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Transmission Indirect,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Transmission Color,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Emission,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Environment,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Debug Sample Count,ZIP,1152,2048,1,X:float,192
+ViewLayer.CryptoObject00,ZIP,1152,2048,4,a:float b:float g:float r:float,192
+ViewLayer.CryptoObject01,ZIP,1152,2048,4,a:float b:float g:float r:float,192
+ViewLayer.CryptoMaterial00,ZIP,1152,2048,4,a:float b:float g:float r:float,192
+ViewLayer.CryptoMaterial01,ZIP,1152,2048,4,a:float b:float g:float r:float,192
+ViewLayer.Noisy Image,DWAA,1152,2048,4,A:half B:half G:half R:half,192
+ViewLayer.Denoising Albedo,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Denoising Specular Albedo,DWAA,1152,2048,3,B:half G:half R:half,192
+ViewLayer.Denoising Normal,ZIP,1152,2048,3,X:float Y:float Z:float,192
+ViewLayer.Denoising Roughness,ZIP,1152,2048,1,X:float,192
+ViewLayer.Denoising Depth,ZIP,1152,2048,1,Z:float,192

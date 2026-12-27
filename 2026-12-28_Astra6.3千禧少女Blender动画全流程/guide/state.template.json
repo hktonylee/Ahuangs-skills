@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "target": "S01",
+  "scope": [],
+  "locked": [],
+  "stages": {
+    "S01": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S02": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S03": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S04": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S05": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S06": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S07": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S08": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S09": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S10": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S11": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S12": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S13": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S14": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S15": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S16": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S17": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S18": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S19": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S20": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S21": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S22": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S23": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S24": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S25": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S26": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S27": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S28": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S29": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S30": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S31": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S32": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S33": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S34": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S35": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S36": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S37": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S38": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S39": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S40": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S41": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S42": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S43": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S44": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S45": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S46": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S47": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    },
+    "S48": {
+      "status": "pending",
+      "version": "",
+      "upstream": {},
+      "artifacts": [],
+      "checks": [],
+      "risks": []
+    }
+  }
+}

@@ -1,0 +1,1171 @@
+[
+  {
+    "stage": "S01",
+    "name": "参考分类与尺度证据",
+    "inputs": [],
+    "files": [
+      "guide/02-角色与动力学.md"
+    ],
+    "decision_ids": [
+      "D001",
+      "D002",
+      "D003",
+      "D065",
+      "D066",
+      "D067",
+      "D068",
+      "D073"
+    ],
+    "scene_ids": [],
+    "restore_commands": [],
+    "requires_history": false
+  },
+  {
+    "stage": "S02",
+    "name": "设计变量隔离",
+    "inputs": [
+      "S01"
+    ],
+    "files": [
+      "guide/02-角色与动力学.md"
+    ],
+    "decision_ids": [
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D008",
+      "D009",
+      "D010",
+      "D011",
+      "D060",
+      "D061"
+    ],
+    "scene_ids": [],
+    "restore_commands": [],
+    "requires_history": false
+  },
+  {
+    "stage": "S03",
+    "name": "体模、形变与绑定",
+    "inputs": [
+      "S02"
+    ],
+    "files": [
+      "scenes/S03a.blend",
+      "scenes/S03b.blend"
+    ],
+    "decision_ids": [
+      "D012",
+      "D013",
+      "D014",
+      "D015",
+      "D016",
+      "D017",
+      "D018",
+      "D019",
+      "D020",
+      "D021",
+      "D022",
+      "D023",
+      "D024",
+      "D025",
+      "D026",
+      "D027",
+      "D028",
+      "D029",
+      "D030",
+      "D031",
+      "D032",
+      "D033",
+      "D034",
+      "D035",
+      "D036",
+      "D037",
+      "D038",
+      "D039",
+      "D040",
+      "D041",
+      "D042",
+      "D043",
+      "D044",
+      "D045",
+      "D046",
+      "D047",
+      "D048",
+      "D049",
+      "D050",
+      "D051"
+    ],
+    "scene_ids": [
+      "S03a",
+      "S03b"
+    ],
+    "restore_commands": [
+      "python3 restore.py S03a",
+      "python3 restore.py S03b"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S04",
+    "name": "发型体积与分区",
+    "inputs": [
+      "S03"
+    ],
+    "files": [
+      "scenes/S04.blend"
+    ],
+    "decision_ids": [
+      "D052",
+      "D053",
+      "D054",
+      "D055",
+      "D056",
+      "D057"
+    ],
+    "scene_ids": [
+      "S04"
+    ],
+    "restore_commands": [
+      "python3 restore.py S04"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S05",
+    "name": "毛发根部绑定",
+    "inputs": [
+      "S04"
+    ],
+    "files": [
+      "scenes/S05.blend"
+    ],
+    "decision_ids": [
+      "D058"
+    ],
+    "scene_ids": [
+      "S05"
+    ],
+    "restore_commands": [
+      "python3 restore.py S05"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S06",
+    "name": "毛发反射标定",
+    "inputs": [
+      "S05"
+    ],
+    "files": [
+      "scenes/S06.blend"
+    ],
+    "decision_ids": [
+      "D059"
+    ],
+    "scene_ids": [
+      "S06"
+    ],
+    "restore_commands": [
+      "python3 restore.py S06"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S07",
+    "name": "车厢、坐姿与动作基线",
+    "inputs": [
+      "S01",
+      "S03",
+      "S06"
+    ],
+    "files": [
+      "scenes/S07a.blend",
+      "scenes/S07b.blend",
+      "scenes/S07c.blend",
+      "scenes/S07d.blend"
+    ],
+    "decision_ids": [
+      "D062",
+      "D063",
+      "D064",
+      "D069",
+      "D070",
+      "D071",
+      "D072",
+      "D074",
+      "D075",
+      "D076",
+      "D077",
+      "D078",
+      "D079",
+      "D080",
+      "D081",
+      "D082",
+      "D083",
+      "D084",
+      "D085",
+      "D086",
+      "D087",
+      "D088",
+      "D089",
+      "D090",
+      "D091",
+      "D092",
+      "D093",
+      "D094",
+      "D095",
+      "D096",
+      "D097",
+      "D098",
+      "D099",
+      "D100",
+      "D101",
+      "D102",
+      "D103"
+    ],
+    "scene_ids": [
+      "S07a",
+      "S07b",
+      "S07c",
+      "S07d"
+    ],
+    "restore_commands": [
+      "python3 restore.py S07a",
+      "python3 restore.py S07b",
+      "python3 restore.py S07c",
+      "python3 restore.py S07d"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S08",
+    "name": "初版服装试穿",
+    "inputs": [
+      "S07"
+    ],
+    "files": [
+      "scenes/S08.blend"
+    ],
+    "decision_ids": [
+      "D104",
+      "D105",
+      "D106",
+      "D107",
+      "D108"
+    ],
+    "scene_ids": [
+      "S08"
+    ],
+    "restore_commands": [
+      "python3 restore.py S08"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S09",
+    "name": "低机位与窗光",
+    "inputs": [
+      "S07",
+      "S08"
+    ],
+    "files": [
+      "scenes/S09a.blend",
+      "scenes/S09b.blend"
+    ],
+    "decision_ids": [
+      "D109",
+      "D110",
+      "D111",
+      "D112",
+      "D113",
+      "D114",
+      "D115"
+    ],
+    "scene_ids": [
+      "S09a",
+      "S09b"
+    ],
+    "restore_commands": [
+      "python3 restore.py S09a",
+      "python3 restore.py S09b"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S10",
+    "name": "表演主曲线",
+    "inputs": [
+      "S09"
+    ],
+    "files": [
+      "scenes/S10a.blend",
+      "scenes/S10b.blend"
+    ],
+    "decision_ids": [
+      "D116",
+      "D117",
+      "D118",
+      "D119",
+      "D120"
+    ],
+    "scene_ids": [
+      "S10a",
+      "S10b"
+    ],
+    "restore_commands": [
+      "python3 restore.py S10a",
+      "python3 restore.py S10b"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S11",
+    "name": "生产服装定版",
+    "inputs": [
+      "S10"
+    ],
+    "files": [
+      "scenes/S11.blend"
+    ],
+    "decision_ids": [
+      "D121",
+      "D122",
+      "D123",
+      "D124",
+      "D125"
+    ],
+    "scene_ids": [
+      "S11"
+    ],
+    "restore_commands": [
+      "python3 restore.py S11"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S12",
+    "name": "首轮布料解算",
+    "inputs": [
+      "S11"
+    ],
+    "files": [
+      "scenes/S12.blend"
+    ],
+    "decision_ids": [
+      "D126",
+      "D127",
+      "D128",
+      "D129",
+      "D130",
+      "D131"
+    ],
+    "scene_ids": [
+      "S12"
+    ],
+    "restore_commands": [
+      "python3 restore.py S12"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S13",
+    "name": "肩颈长度与联动",
+    "inputs": [
+      "S10",
+      "S12"
+    ],
+    "files": [
+      "scenes/S13.blend"
+    ],
+    "decision_ids": [
+      "D132",
+      "D133"
+    ],
+    "scene_ids": [
+      "S13"
+    ],
+    "restore_commands": [
+      "python3 restore.py S13"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S14",
+    "name": "书本与局部气流",
+    "inputs": [
+      "S12",
+      "S13"
+    ],
+    "files": [
+      "scenes/S14.blend"
+    ],
+    "decision_ids": [
+      "D134"
+    ],
+    "scene_ids": [
+      "S14"
+    ],
+    "restore_commands": [
+      "python3 restore.py S14"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S15",
+    "name": "带道具重算服装",
+    "inputs": [
+      "S11",
+      "S13",
+      "S14"
+    ],
+    "files": [
+      "scenes/S15.blend"
+    ],
+    "decision_ids": [
+      "D135",
+      "D136"
+    ],
+    "scene_ids": [
+      "S15"
+    ],
+    "restore_commands": [
+      "python3 restore.py S15"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S16",
+    "name": "头形候选筛选",
+    "inputs": [
+      "S15"
+    ],
+    "files": [
+      "scenes/S16.blend"
+    ],
+    "decision_ids": [
+      "D137"
+    ],
+    "scene_ids": [
+      "S16"
+    ],
+    "restore_commands": [
+      "python3 restore.py S16"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S17",
+    "name": "五官局部修正",
+    "inputs": [
+      "S16"
+    ],
+    "files": [
+      "scenes/S17.blend"
+    ],
+    "decision_ids": [
+      "D138"
+    ],
+    "scene_ids": [
+      "S17"
+    ],
+    "restore_commands": [
+      "python3 restore.py S17"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S18",
+    "name": "基础皮肤与眉睫",
+    "inputs": [
+      "S17"
+    ],
+    "files": [
+      "scenes/S18.blend"
+    ],
+    "decision_ids": [
+      "D139",
+      "D140"
+    ],
+    "scene_ids": [
+      "S18"
+    ],
+    "restore_commands": [
+      "python3 restore.py S18"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S19",
+    "name": "头皮重定位",
+    "inputs": [
+      "S06",
+      "S18"
+    ],
+    "files": [
+      "scenes/S19.blend"
+    ],
+    "decision_ids": [
+      "D141"
+    ],
+    "scene_ids": [
+      "S19"
+    ],
+    "restore_commands": [
+      "python3 restore.py S19"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S20",
+    "name": "密度与透光",
+    "inputs": [
+      "S19"
+    ],
+    "files": [
+      "scenes/S20.blend"
+    ],
+    "decision_ids": [
+      "D142",
+      "D143",
+      "D144"
+    ],
+    "scene_ids": [
+      "S20"
+    ],
+    "restore_commands": [
+      "python3 restore.py S20"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S21",
+    "name": "发梢动力学",
+    "inputs": [
+      "S13",
+      "S20"
+    ],
+    "files": [
+      "scenes/S21.blend"
+    ],
+    "decision_ids": [
+      "D145",
+      "D146",
+      "D147",
+      "D148",
+      "D149"
+    ],
+    "scene_ids": [
+      "S21"
+    ],
+    "restore_commands": [
+      "python3 restore.py S21"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S22",
+    "name": "带发头形复选",
+    "inputs": [
+      "S18",
+      "S21"
+    ],
+    "files": [
+      "scenes/S22.blend"
+    ],
+    "decision_ids": [
+      "D150",
+      "D151",
+      "D152",
+      "D153"
+    ],
+    "scene_ids": [
+      "S22"
+    ],
+    "restore_commands": [
+      "python3 restore.py S22"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S23",
+    "name": "镜头内五官确认",
+    "inputs": [
+      "S22"
+    ],
+    "files": [
+      "scenes/S23.blend"
+    ],
+    "decision_ids": [
+      "D154",
+      "D155",
+      "D156"
+    ],
+    "scene_ids": [
+      "S23"
+    ],
+    "restore_commands": [
+      "python3 restore.py S23"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S24",
+    "name": "日光与天空分离",
+    "inputs": [
+      "S09",
+      "S23"
+    ],
+    "files": [
+      "scenes/S24.blend"
+    ],
+    "decision_ids": [
+      "D157",
+      "D158",
+      "D159",
+      "D160",
+      "D161"
+    ],
+    "scene_ids": [
+      "S24"
+    ],
+    "restore_commands": [
+      "python3 restore.py S24"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S25",
+    "name": "手臂与手部基础形体",
+    "inputs": [
+      "S13",
+      "S24"
+    ],
+    "files": [
+      "scenes/S25.blend"
+    ],
+    "decision_ids": [
+      "D162"
+    ],
+    "scene_ids": [
+      "S25"
+    ],
+    "restore_commands": [
+      "python3 restore.py S25"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S26",
+    "name": "关节联动校正",
+    "inputs": [
+      "S25"
+    ],
+    "files": [
+      "scenes/S26.blend"
+    ],
+    "decision_ids": [
+      "D163",
+      "D164",
+      "D165"
+    ],
+    "scene_ids": [
+      "S26"
+    ],
+    "restore_commands": [
+      "python3 restore.py S26"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S27",
+    "name": "双手静态受力",
+    "inputs": [
+      "S14",
+      "S26"
+    ],
+    "files": [
+      "scenes/S27.blend"
+    ],
+    "decision_ids": [
+      "D166",
+      "D167"
+    ],
+    "scene_ids": [
+      "S27"
+    ],
+    "restore_commands": [
+      "python3 restore.py S27"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S28",
+    "name": "双手时序与接触",
+    "inputs": [
+      "S10",
+      "S27"
+    ],
+    "files": [
+      "scenes/S28.blend"
+    ],
+    "decision_ids": [
+      "D168"
+    ],
+    "scene_ids": [
+      "S28"
+    ],
+    "restore_commands": [
+      "python3 restore.py S28"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S29",
+    "name": "手臂着色与迁移审计",
+    "inputs": [
+      "S18",
+      "S28"
+    ],
+    "files": [
+      "scenes/S29.blend"
+    ],
+    "decision_ids": [
+      "D169",
+      "D170",
+      "D171"
+    ],
+    "scene_ids": [
+      "S29"
+    ],
+    "restore_commands": [
+      "python3 restore.py S29"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S30",
+    "name": "眼口驱动修复",
+    "inputs": [
+      "S29"
+    ],
+    "files": [
+      "scenes/S30.blend"
+    ],
+    "decision_ids": [
+      "D172"
+    ],
+    "scene_ids": [
+      "S30"
+    ],
+    "restore_commands": [
+      "python3 restore.py S30"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S31",
+    "name": "面部材质迁移",
+    "inputs": [
+      "S30"
+    ],
+    "files": [
+      "scenes/S31.blend"
+    ],
+    "decision_ids": [
+      "D173",
+      "D174",
+      "D175",
+      "D176"
+    ],
+    "scene_ids": [
+      "S31"
+    ],
+    "restore_commands": [
+      "python3 restore.py S31"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S32",
+    "name": "渲染表面与服装细件",
+    "inputs": [
+      "S15",
+      "S28",
+      "S31"
+    ],
+    "files": [
+      "scenes/S32a.blend",
+      "scenes/S32b.blend"
+    ],
+    "decision_ids": [
+      "D177",
+      "D178",
+      "D179"
+    ],
+    "scene_ids": [
+      "S32a",
+      "S32b"
+    ],
+    "restore_commands": [
+      "python3 restore.py S32a",
+      "python3 restore.py S32b"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S33",
+    "name": "窗外视差与叶影",
+    "inputs": [
+      "S24",
+      "S32"
+    ],
+    "files": [
+      "scenes/S33.blend"
+    ],
+    "decision_ids": [
+      "D180",
+      "D181",
+      "D182",
+      "D183"
+    ],
+    "scene_ids": [
+      "S33"
+    ],
+    "restore_commands": [
+      "python3 restore.py S33"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S34",
+    "name": "玻璃透射与反射",
+    "inputs": [
+      "S33"
+    ],
+    "files": [
+      "scenes/S34.blend"
+    ],
+    "decision_ids": [
+      "D184",
+      "D185"
+    ],
+    "scene_ids": [
+      "S34"
+    ],
+    "restore_commands": [
+      "python3 restore.py S34"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S35",
+    "name": "车内材料分区",
+    "inputs": [
+      "S34"
+    ],
+    "files": [
+      "scenes/S35.blend"
+    ],
+    "decision_ids": [
+      "D186"
+    ],
+    "scene_ids": [
+      "S35"
+    ],
+    "restore_commands": [
+      "python3 restore.py S35"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S36",
+    "name": "随身配饰装配",
+    "inputs": [
+      "S21",
+      "S35"
+    ],
+    "files": [
+      "scenes/S36.blend"
+    ],
+    "decision_ids": [
+      "D187"
+    ],
+    "scene_ids": [
+      "S36"
+    ],
+    "restore_commands": [
+      "python3 restore.py S36"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S37",
+    "name": "逆光发束精修",
+    "inputs": [
+      "S21",
+      "S36"
+    ],
+    "files": [
+      "scenes/S37.blend"
+    ],
+    "decision_ids": [
+      "D188",
+      "D189",
+      "D190"
+    ],
+    "scene_ids": [
+      "S37"
+    ],
+    "restore_commands": [
+      "python3 restore.py S37"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S38",
+    "name": "耳线可读性与补光",
+    "inputs": [
+      "S24",
+      "S37"
+    ],
+    "files": [
+      "scenes/S38.blend"
+    ],
+    "decision_ids": [
+      "D191"
+    ],
+    "scene_ids": [
+      "S38"
+    ],
+    "restore_commands": [
+      "python3 restore.py S38"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S39",
+    "name": "基础色彩变换",
+    "inputs": [
+      "S38"
+    ],
+    "files": [
+      "scenes/S39.blend"
+    ],
+    "decision_ids": [
+      "D192"
+    ],
+    "scene_ids": [
+      "S39"
+    ],
+    "restore_commands": [
+      "python3 restore.py S39"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S40",
+    "name": "连续低成本预演",
+    "inputs": [
+      "S39"
+    ],
+    "files": [
+      "scenes/S40.blend"
+    ],
+    "decision_ids": [
+      "D193",
+      "D194"
+    ],
+    "scene_ids": [
+      "S40"
+    ],
+    "restore_commands": [
+      "python3 restore.py S40"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S41",
+    "name": "景深与快门子帧",
+    "inputs": [
+      "S32",
+      "S40"
+    ],
+    "files": [
+      "scenes/S41.blend"
+    ],
+    "decision_ids": [
+      "D195"
+    ],
+    "scene_ids": [
+      "S41"
+    ],
+    "restore_commands": [
+      "python3 restore.py S41"
+    ],
+    "requires_history": true
+  },
+  {
+    "stage": "S42",
+    "name": "试渲与生产源冻结",
+    "inputs": [
+      "S41"
+    ],
+    "files": [
+      "scenes/S42_Main.blend"
+    ],
+    "decision_ids": [
+      "D196",
+      "D197",
+      "D198",
+      "D199",
+      "D200",
+      "D201",
+      "D202"
+    ],
+    "scene_ids": [
+      "S42"
+    ],
+    "restore_commands": [],
+    "requires_history": false
+  },
+  {
+    "stage": "S43",
+    "name": "彩色主段渲染",
+    "inputs": [
+      "S42"
+    ],
+    "files": [
+      "scenes/S42_Main.blend",
+      "media/S43_Base.mp4",
+      "tools/export_frame.py"
+    ],
+    "decision_ids": [
+      "D203",
+      "D204",
+      "D205",
+      "D206",
+      "D207",
+      "D208",
+      "D209",
+      "D210"
+    ],
+    "scene_ids": [
+      "S42"
+    ],
+    "restore_commands": [],
+    "requires_history": false
+  },
+  {
+    "stage": "S44",
+    "name": "分轨声音设计",
+    "inputs": [
+      "S43"
+    ],
+    "files": [
+      "scenes/S44_Audio.blend",
+      "meta/tracks.json",
+      "media/S43_Base.mp4"
+    ],
+    "decision_ids": [
+      "D211",
+      "D212",
+      "D213"
+    ],
+    "scene_ids": [
+      "S44"
+    ],
+    "restore_commands": [],
+    "requires_history": false
+  },
+  {
+    "stage": "S45",
+    "name": "分区精修与批处理",
+    "inputs": [
+      "S43",
+      "S44"
+    ],
+    "files": [
+      "guide/03-成像与交付.md",
+      "tools/grade.py"
+    ],
+    "decision_ids": [
+      "D214",
+      "D215",
+      "D216",
+      "D217",
+      "D218"
+    ],
+    "scene_ids": [],
+    "restore_commands": [],
+    "requires_history": false,
+    "external_inputs": [
+      "逐帧 EXR 和同名基础 PNG",
+      "Blender 配套 OCIO 配置"
+    ]
+  },
+  {
+    "stage": "S46",
+    "name": "白模前奏分支",
+    "inputs": [
+      "S42"
+    ],
+    "files": [
+      "scenes/S46_Prelude.blend"
+    ],
+    "decision_ids": [
+      "D219",
+      "D220"
+    ],
+    "scene_ids": [
+      "S46"
+    ],
+    "restore_commands": [
+      "python3 restore.py S46"
+    ],
+    "requires_history": false
+  },
+  {
+    "stage": "S47",
+    "name": "白模转彩与音画合并",
+    "inputs": [
+      "S44",
+      "S45",
+      "S46"
+    ],
+    "files": [
+      "guide/03-成像与交付.md",
+      "tools/assemble.py",
+      "media/S48_Delivery.mov"
+    ],
+    "decision_ids": [
+      "D221"
+    ],
+    "scene_ids": [],
+    "restore_commands": [],
+    "requires_history": false,
+    "external_inputs": [
+      "192 帧精修 PNG",
+      "media/S45_Grade.mp4",
+      "media/S46_Preview.mp4"
+    ]
+  },
+  {
+    "stage": "S48",
+    "name": "交付版本验证",
+    "inputs": [
+      "S47"
+    ],
+    "files": [
+      "media/S48_Delivery.mov",
+      "guide/data/frame-map.csv"
+    ],
+    "decision_ids": [
+      "D222"
+    ],
+    "scene_ids": [],
+    "restore_commands": [],
+    "requires_history": false
+  }
+]
