@@ -1,0 +1,280 @@
+{
+  "records": [
+    {
+      "uri": "index.html",
+      "mode": "orbit",
+      "eye": [
+        448,
+        232,
+        259
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=312.5997,102.0602,241.606,105.1088,46.1223,32.2773,40.8145",
+      "mode": "drone",
+      "eye": [
+        312.5997,
+        102.0602,
+        241.606
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=37.2283,84.5866,339.9339,17.6271,22.3331,47.1195,41.2479",
+      "mode": "drone",
+      "eye": [
+        37.2283,
+        84.5866,
+        339.9339
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=7.158,95.3575,-421.7866,13.2083,26.6027,-129.8343,41.8834",
+      "mode": "drone",
+      "eye": [
+        7.158,
+        95.3575,
+        -421.7866
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=126,23,182,40,12,125,43",
+      "mode": "drone",
+      "eye": [
+        126,
+        23,
+        182
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=22.8,1.1,194.33,23.67,2.42,181,39",
+      "mode": "drone",
+      "eye": [
+        22.8,
+        1.1,
+        194.33
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=83,1.65,171,123,8.85,171,35",
+      "mode": "drone",
+      "eye": [
+        83,
+        1.65,
+        171
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=48.4,5.94,146.7,54,7.18,140,37.9",
+      "mode": "drone",
+      "eye": [
+        48.4,
+        5.94,
+        146.7
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=142,19,144,77,15,-1,51",
+      "mode": "drone",
+      "eye": [
+        142,
+        19,
+        144
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=137,2.4,79,150,3.46,37,28",
+      "mode": "drone",
+      "eye": [
+        137,
+        2.4,
+        79
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=-124,22,-78,-122,5.7,24,53",
+      "mode": "drone",
+      "eye": [
+        -124,
+        22,
+        -78
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=-7,52,-95,-4,14,-231,29",
+      "mode": "drone",
+      "eye": [
+        -7,
+        52,
+        -95
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=49,1.65,177,23,5,166,68",
+      "mode": "drone",
+      "eye": [
+        49,
+        1.65,
+        177
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=-62.36,6.45,42,-127,3,5,74",
+      "mode": "drone",
+      "eye": [
+        -62.36,
+        6.45,
+        42
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=16,8.85,-148,16,7.32,-220,68",
+      "mode": "drone",
+      "eye": [
+        16,
+        8.85,
+        -148
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=89,1.65,76,108,7,95,67",
+      "mode": "drone",
+      "eye": [
+        89,
+        1.65,
+        76
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=106.8,1.65,41.8,119,0,52,44",
+      "mode": "drone",
+      "eye": [
+        106.8,
+        1.65,
+        41.8
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=106.8,1.65,41.8,119,0,52,44&blue",
+      "mode": "drone",
+      "eye": [
+        106.8,
+        1.65,
+        41.8
+      ],
+      "light": 1,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=76,7.1,135,33,9,122,54",
+      "mode": "drone",
+      "eye": [
+        76,
+        7.1,
+        135
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?view=76,7.1,135,33,9,122,54&blue",
+      "mode": "drone",
+      "eye": [
+        76,
+        7.1,
+        135
+      ],
+      "light": 1,
+      "error": 0
+    },
+    {
+      "uri": "index.html?tour=32",
+      "mode": "tour",
+      "eye": [
+        47.587342329697485,
+        17.03795228142243,
+        89.94087833964026
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?tour=32&blue",
+      "mode": "tour",
+      "eye": [
+        47.58630267409042,
+        17.037943095249297,
+        89.94089291975044
+      ],
+      "light": 1,
+      "error": 0
+    },
+    {
+      "uri": "index.html?blue",
+      "mode": "orbit",
+      "eye": [
+        448,
+        232,
+        259
+      ],
+      "light": 1,
+      "error": 0
+    },
+    {
+      "uri": "index.html?tour=0",
+      "mode": "tour",
+      "eye": [
+        135.0428270981727,
+        53.988901123868025,
+        527.748509139801
+      ],
+      "light": 0,
+      "error": 0
+    },
+    {
+      "uri": "index.html?walk",
+      "mode": "walk",
+      "eye": [
+        446.6755006155823,
+        231.26482305252864,
+        258.80148467057643
+      ],
+      "light": 0,
+      "error": 0
+    }
+  ],
+  "broken": []
+}

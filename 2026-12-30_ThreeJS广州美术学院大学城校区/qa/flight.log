@@ -1,0 +1,60 @@
+
+> gafa-dusk@1.0.0 test
+> node qa/verify.mjs --tour
+
+info GAFA {"instances":106950,"batches":1176,"details":904,"ms":1295,"view":{"frame":31,"calls":402,"triangles":1349118,"points":0,"lines":0}}
+home orbit [ '448.0', '232.0', '259.0' ]
+overview {
+  frames: 148,
+  ms: 2466.6,
+  fps: 60,
+  p95MS: 16.7,
+  resolution: [ 1440, 900 ],
+  calls: 402,
+  triangles: 1348806
+}
+top orbit [ '0.0', '885.0', '-120.0' ]
+rotate orbit [ '328.4', '275.2', '353.1' ]
+pan orbit [ '299.9', '275.3', '357.8' ]
+zoom orbit [ '238.3', '205.0', '261.0' ]
+focus orbit [ '223.6', '43.9', '192.1' ]
+landed walk [ '32.4', '1.6', '196.7' ]
+walk walk [ '30.7', '1.6', '195.6' ]
+look walk [ '30.7', '1.6', '195.6' ]
+lift drone [ '30.7', '27.0', '195.6' ]
+rise drone [ '30.7', '32.6', '195.6' ]
+lower drone [ '30.7', '27.0', '195.6' ]
+tour {
+  frames: 148,
+  ms: 2466.5999999999985,
+  fps: 60,
+  p95MS: 16.7,
+  resolution: [ 1440, 900 ],
+  calls: 407,
+  triangles: 1083594
+}
+tour tour [ '143.5', '51.7', '474.8' ]
+override drone [ '151.8', '51.3', '466.8' ]
+walking {
+  frames: 146,
+  ms: 2466.5,
+  fps: 59.2,
+  p95MS: 16.8,
+  resolution: [ 1440, 900 ],
+  calls: 712,
+  triangles: 1567572
+}
+climb walk [ '33.0', '6.4', '134.9' ]
+night walk [ '33.0', '6.4', '134.9' ]
+t12 tour [ '160.0', '40.9', '224.4' ]
+t19 tour [ '149.9', '27.1', '111.3' ]
+t32 tour [ '48.8', '17.0', '89.9' ]
+t46 tour [ '-112.6', '31.1', '75.7' ]
+t58 tour [ '-90.3', '48.1', '-55.7' ]
+t70 tour [ '16.0', '23.6', '-138.4' ]
+t83 tour [ '12.5', '33.4', '-249.6' ]
+t97 tour [ '95.8', '122.5', '-380.6' ]
+t111 tour [ '175.4', '297.3', '-657.8' ]
+end drone [ '180.0', '310.0', '-686.0' ]
+Complete tour { ms: 114014.59999999404, frames: 6841, fps: 60 }
+All browser checks passed

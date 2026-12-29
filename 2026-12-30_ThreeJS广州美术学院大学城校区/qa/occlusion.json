@@ -1,0 +1,25 @@
+{
+  "regions": {
+    "left": [
+      675,
+      450,
+      699,
+      521
+    ],
+    "right": [
+      765,
+      452,
+      795,
+      528
+    ]
+  },
+  "metric": "mean absolute green-channel difference from no-AO control",
+  "intermediate": {
+    "left": 6.9894,
+    "right": 8.4789
+  },
+  "final": {
+    "left": 0.1174,
+    "right": 0.0026
+  }
+}

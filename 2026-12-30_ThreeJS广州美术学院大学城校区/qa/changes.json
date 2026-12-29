@@ -1,0 +1,453 @@
+{
+  "images": [
+    {
+      "shot": "refGate.jpg",
+      "left": "refGate.jpg",
+      "ref": "refGate",
+      "dims": [
+        1696,
+        1040
+      ],
+      "second": [
+        1696,
+        1040
+      ],
+      "ratio": 1.6295843520782396
+    },
+    {
+      "shot": "matched-001.jpg",
+      "left": "matched-001.jpg",
+      "ref": "matched-001",
+      "dims": [
+        1824,
+        1026
+      ],
+      "second": [
+        1824,
+        1026
+      ],
+      "ratio": 1.7792378449408672
+    },
+    {
+      "shot": "refSign.jpg",
+      "left": "refSign.jpg",
+      "ref": "refSign",
+      "dims": [
+        1728,
+        972
+      ],
+      "second": [
+        1728,
+        972
+      ],
+      "ratio": 1.7792378449408672
+    },
+    {
+      "shot": "test-apron.jpg",
+      "left": "test-apron.jpg",
+      "ref": null,
+      "dims": [
+        1120,
+        700
+      ],
+      "second": [
+        1120,
+        700
+      ],
+      "ratio": 1.5990220048899755
+    },
+    {
+      "shot": "refBull.jpg",
+      "left": "refBull.jpg",
+      "ref": "refBull",
+      "dims": [
+        1560,
+        1040
+      ],
+      "second": [
+        1560,
+        1040
+      ],
+      "ratio": 1.4987775061124695
+    },
+    {
+      "shot": "refField.jpg",
+      "left": "refField.jpg",
+      "ref": "refField",
+      "dims": [
+        1620,
+        1080
+      ],
+      "second": [
+        1620,
+        1080
+      ],
+      "ratio": 1.4987775061124695
+    },
+    {
+      "shot": "gallery.jpg",
+      "left": "gallery.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "grove.jpg",
+      "left": "grove.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "refMuseum.jpg",
+      "left": "refMuseum.jpg",
+      "ref": "refMuseum",
+      "dims": [
+        1700,
+        1027
+      ],
+      "second": [
+        1700,
+        1027
+      ],
+      "ratio": 1.6540342298288508
+    },
+    {
+      "shot": "matched-158.jpg",
+      "left": "matched-158.jpg",
+      "ref": "matched-158",
+      "dims": [
+        1824,
+        1026
+      ],
+      "second": [
+        1824,
+        1026
+      ],
+      "ratio": 1.7792378449408672
+    },
+    {
+      "shot": "matched-316.jpg",
+      "left": "matched-316.jpg",
+      "ref": "matched-316",
+      "dims": [
+        1824,
+        1026
+      ],
+      "second": [
+        1824,
+        1026
+      ],
+      "ratio": 1.7792378449408672
+    },
+    {
+      "shot": "test-road.jpg",
+      "left": "test-road.jpg",
+      "ref": null,
+      "dims": [
+        1120,
+        700
+      ],
+      "second": [
+        1120,
+        700
+      ],
+      "ratio": 1.5990220048899755
+    },
+    {
+      "shot": "refDorm.jpg",
+      "left": "refDorm.jpg",
+      "ref": "refDorm",
+      "dims": [
+        1824,
+        671
+      ],
+      "second": [
+        1824,
+        671
+      ],
+      "ratio": 2.718875502008032
+    },
+    {
+      "shot": "refLake.jpg",
+      "left": "refLake.jpg",
+      "ref": "refLake",
+      "dims": [
+        1824,
+        640
+      ],
+      "second": [
+        1824,
+        640
+      ],
+      "ratio": 2.8505263157894736
+    },
+    {
+      "shot": "refIsland.jpg",
+      "left": "refIsland.jpg",
+      "ref": "refIsland",
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "refPass.jpg",
+      "left": "refPass.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "refWest.jpg",
+      "left": "refWest.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "refLight.jpg",
+      "left": "refLight.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "canopy.jpg",
+      "left": "canopy.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "terrace.jpg",
+      "left": "terrace.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "courtyard.jpg",
+      "left": "courtyard.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "lake.jpg",
+      "left": "lake.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "aerial.jpg",
+      "left": "aerial.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "hill.jpg",
+      "left": "hill.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "campus.jpg",
+      "left": "campus.jpg",
+      "ref": null,
+      "dims": [
+        1920,
+        1200
+      ],
+      "second": [
+        1920,
+        1200
+      ],
+      "ratio": 1.5990220048899755
+    },
+    {
+      "shot": "dusk.jpg",
+      "left": "dusk.jpg",
+      "ref": null,
+      "dims": [
+        1920,
+        1200
+      ],
+      "second": [
+        1920,
+        1200
+      ],
+      "ratio": 1.5990220048899755
+    },
+    {
+      "shot": "blue-museum.jpg",
+      "left": "blue-museum.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "blue-lake.jpg",
+      "left": "blue-lake.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "blue-island.jpg",
+      "left": "blue-island.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "blue-gallery.jpg",
+      "left": "blue-gallery.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "blue-refLight.jpg",
+      "left": "blue-refLight.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    },
+    {
+      "shot": "blue-aerial.jpg",
+      "left": "blue-aerial.jpg",
+      "ref": null,
+      "dims": [
+        1700,
+        1062
+      ],
+      "second": [
+        1700,
+        1062
+      ],
+      "ratio": 1.6002444987775062
+    }
+  ],
+  "broken": []
+}

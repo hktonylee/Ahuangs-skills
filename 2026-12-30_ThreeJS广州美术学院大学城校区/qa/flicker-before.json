@@ -1,0 +1,986 @@
+{
+  "normal": {
+    "plaza": {
+      "still": {
+        "mean": 0.1285,
+        "rms": 0.4899,
+        "over12": 0.0002,
+        "over36": 0,
+        "max": 15,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1789,
+        "rms": 0.7147,
+        "over12": 0.0598,
+        "over36": 0.0003,
+        "max": 40,
+        "error": 0
+      }
+    },
+    "apron": {
+      "still": {
+        "mean": 0.2649,
+        "rms": 0.792,
+        "over12": 0.0066,
+        "over36": 0.0007,
+        "max": 63,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2418,
+        "rms": 1.6266,
+        "over12": 0.7944,
+        "over36": 0.0077,
+        "max": 60,
+        "error": 0
+      }
+    },
+    "platform": {
+      "still": {
+        "mean": 0.1181,
+        "rms": 0.485,
+        "over12": 0,
+        "over36": 0,
+        "max": 10,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1754,
+        "rms": 0.7252,
+        "over12": 0.0468,
+        "over36": 0.0023,
+        "max": 41,
+        "error": 0
+      }
+    },
+    "road": {
+      "still": {
+        "mean": 0.4828,
+        "rms": 4.0726,
+        "over12": 0.5672,
+        "over36": 0.2647,
+        "max": 131,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0412,
+        "rms": 0.7537,
+        "over12": 0.0461,
+        "over36": 0.0137,
+        "max": 119,
+        "error": 0
+      }
+    },
+    "track": {
+      "still": {
+        "mean": 0.7504,
+        "rms": 4.1406,
+        "over12": 1.0684,
+        "over36": 0.354,
+        "max": 108,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2136,
+        "rms": 2.1002,
+        "over12": 0.2755,
+        "over36": 0.0905,
+        "max": 127,
+        "error": 0
+      }
+    },
+    "raised": {
+      "still": {
+        "mean": 0.4017,
+        "rms": 1.5368,
+        "over12": 0.0561,
+        "over36": 0.0236,
+        "max": 129,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2388,
+        "rms": 1.7213,
+        "over12": 1.0335,
+        "over36": 0.0051,
+        "max": 96,
+        "error": 0
+      }
+    },
+    "field": {
+      "still": {
+        "mean": 0.2117,
+        "rms": 0.9364,
+        "over12": 0.0272,
+        "over36": 0.007,
+        "max": 109,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0151,
+        "rms": 0.2329,
+        "over12": 0.0025,
+        "over36": 0.0006,
+        "max": 139,
+        "error": 0
+      }
+    },
+    "south": {
+      "still": {
+        "mean": 1.4833,
+        "rms": 6.4271,
+        "over12": 1.6128,
+        "over36": 0.7959,
+        "max": 123,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.4463,
+        "rms": 2.5979,
+        "over12": 2.384,
+        "over36": 0.0119,
+        "max": 107,
+        "error": 0
+      }
+    },
+    "path": {
+      "still": {
+        "mean": 0.098,
+        "rms": 0.6376,
+        "over12": 0.0175,
+        "over36": 0.0035,
+        "max": 81,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0432,
+        "rms": 0.2867,
+        "over12": 0.007,
+        "over36": 0.0005,
+        "max": 58,
+        "error": 0
+      }
+    }
+  },
+  "noReflect": {
+    "plaza": {
+      "still": {
+        "mean": 0.1149,
+        "rms": 0.4849,
+        "over12": 0,
+        "over36": 0,
+        "max": 8,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.157,
+        "rms": 0.6632,
+        "over12": 0.0455,
+        "over36": 0,
+        "max": 35,
+        "error": 0
+      }
+    },
+    "apron": {
+      "still": {
+        "mean": 0.2295,
+        "rms": 0.6958,
+        "over12": 0.0002,
+        "over36": 0,
+        "max": 13,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2185,
+        "rms": 1.6342,
+        "over12": 0.8375,
+        "over36": 0.0067,
+        "max": 40,
+        "error": 0
+      }
+    },
+    "platform": {
+      "still": {
+        "mean": 0.1333,
+        "rms": 0.5267,
+        "over12": 0,
+        "over36": 0,
+        "max": 12,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1785,
+        "rms": 0.7503,
+        "over12": 0.0515,
+        "over36": 0.0039,
+        "max": 42,
+        "error": 0
+      }
+    },
+    "road": {
+      "still": {
+        "mean": 0.4946,
+        "rms": 4.6004,
+        "over12": 0.6768,
+        "over36": 0.3216,
+        "max": 133,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0299,
+        "rms": 0.8039,
+        "over12": 0.048,
+        "over36": 0.0176,
+        "max": 123,
+        "error": 0
+      }
+    },
+    "track": {
+      "still": {
+        "mean": 0.7133,
+        "rms": 3.9792,
+        "over12": 0.9853,
+        "over36": 0.326,
+        "max": 107,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2135,
+        "rms": 2.1002,
+        "over12": 0.2758,
+        "over36": 0.0903,
+        "max": 127,
+        "error": 0
+      }
+    },
+    "raised": {
+      "still": {
+        "mean": 0.3492,
+        "rms": 1.5118,
+        "over12": 0.061,
+        "over36": 0.0243,
+        "max": 131,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2604,
+        "rms": 1.8753,
+        "over12": 1.1102,
+        "over36": 0.006,
+        "max": 79,
+        "error": 0
+      }
+    },
+    "field": {
+      "still": {
+        "mean": 0.2115,
+        "rms": 0.9545,
+        "over12": 0.0293,
+        "over36": 0.0072,
+        "max": 108,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0152,
+        "rms": 0.2319,
+        "over12": 0.0024,
+        "over36": 0.0006,
+        "max": 139,
+        "error": 0
+      }
+    },
+    "south": {
+      "still": {
+        "mean": 1.5742,
+        "rms": 6.8771,
+        "over12": 1.7675,
+        "over36": 0.911,
+        "max": 120,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.4503,
+        "rms": 2.6179,
+        "over12": 2.5789,
+        "over36": 0.0124,
+        "max": 125,
+        "error": 0
+      }
+    },
+    "path": {
+      "still": {
+        "mean": 0.0263,
+        "rms": 0.213,
+        "over12": 0,
+        "over36": 0,
+        "max": 6,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0145,
+        "rms": 0.1853,
+        "over12": 0.0056,
+        "over36": 0,
+        "max": 30,
+        "error": 0
+      }
+    }
+  },
+  "noShadow": {
+    "plaza": {
+      "still": {
+        "mean": 0.1043,
+        "rms": 0.4211,
+        "over12": 0.0007,
+        "over36": 0,
+        "max": 23,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1635,
+        "rms": 0.6422,
+        "over12": 0.0402,
+        "over36": 0.0002,
+        "max": 45,
+        "error": 0
+      }
+    },
+    "apron": {
+      "still": {
+        "mean": 0.2986,
+        "rms": 0.88,
+        "over12": 0.0092,
+        "over36": 0.0004,
+        "max": 52,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2447,
+        "rms": 1.6445,
+        "over12": 0.7944,
+        "over36": 0.0082,
+        "max": 57,
+        "error": 0
+      }
+    },
+    "platform": {
+      "still": {
+        "mean": 0.1311,
+        "rms": 0.5553,
+        "over12": 0,
+        "over36": 0,
+        "max": 12,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1924,
+        "rms": 0.8403,
+        "over12": 0.0704,
+        "over36": 0.0047,
+        "max": 45,
+        "error": 0
+      }
+    },
+    "road": {
+      "still": {
+        "mean": 0.5718,
+        "rms": 4.9349,
+        "over12": 0.655,
+        "over36": 0.3673,
+        "max": 126,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0461,
+        "rms": 0.8435,
+        "over12": 0.0484,
+        "over36": 0.0168,
+        "max": 116,
+        "error": 0
+      }
+    },
+    "track": {
+      "still": {
+        "mean": 0.9063,
+        "rms": 5.215,
+        "over12": 1.3512,
+        "over36": 0.5768,
+        "max": 115,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2379,
+        "rms": 2.3196,
+        "over12": 0.2929,
+        "over36": 0.1037,
+        "max": 128,
+        "error": 0
+      }
+    },
+    "raised": {
+      "still": {
+        "mean": 0.461,
+        "rms": 1.6864,
+        "over12": 0.0823,
+        "over36": 0.0303,
+        "max": 141,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2678,
+        "rms": 1.8882,
+        "over12": 1.0756,
+        "over36": 0.0069,
+        "max": 88,
+        "error": 0
+      }
+    },
+    "field": {
+      "still": {
+        "mean": 0.2241,
+        "rms": 1.0732,
+        "over12": 0.0255,
+        "over36": 0.0102,
+        "max": 113,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0158,
+        "rms": 0.2384,
+        "over12": 0.0022,
+        "over36": 0.0006,
+        "max": 150,
+        "error": 0
+      }
+    },
+    "south": {
+      "still": {
+        "mean": 1.9436,
+        "rms": 8.5161,
+        "over12": 2.2758,
+        "over36": 1.3129,
+        "max": 127,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.4644,
+        "rms": 2.7014,
+        "over12": 2.531,
+        "over36": 0.0183,
+        "max": 135,
+        "error": 0
+      }
+    },
+    "path": {
+      "still": {
+        "mean": 0.0902,
+        "rms": 0.7344,
+        "over12": 0.02,
+        "over36": 0.0072,
+        "max": 94,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0467,
+        "rms": 0.2931,
+        "over12": 0.0055,
+        "over36": 0.0008,
+        "max": 58,
+        "error": 0
+      }
+    }
+  },
+  "noAO": {
+    "plaza": {
+      "still": {
+        "mean": 0.1435,
+        "rms": 0.5061,
+        "over12": 0.0012,
+        "over36": 0.0001,
+        "max": 40,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2052,
+        "rms": 0.7053,
+        "over12": 0.0382,
+        "over36": 0.0002,
+        "max": 56,
+        "error": 0
+      }
+    },
+    "apron": {
+      "still": {
+        "mean": 0.3013,
+        "rms": 0.9004,
+        "over12": 0.0099,
+        "over36": 0.0005,
+        "max": 50,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2485,
+        "rms": 1.6781,
+        "over12": 0.8042,
+        "over36": 0.0144,
+        "max": 60,
+        "error": 0
+      }
+    },
+    "platform": {
+      "still": {
+        "mean": 0.1246,
+        "rms": 0.5048,
+        "over12": 0,
+        "over36": 0,
+        "max": 12,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1781,
+        "rms": 0.7484,
+        "over12": 0.0514,
+        "over36": 0.0034,
+        "max": 41,
+        "error": 0
+      }
+    },
+    "road": {
+      "still": {
+        "mean": 0.4585,
+        "rms": 3.9964,
+        "over12": 0.4935,
+        "over36": 0.2542,
+        "max": 125,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.04,
+        "rms": 0.7472,
+        "over12": 0.0477,
+        "over36": 0.0121,
+        "max": 122,
+        "error": 0
+      }
+    },
+    "track": {
+      "still": {
+        "mean": 0.5942,
+        "rms": 3.4033,
+        "over12": 0.7077,
+        "over36": 0.2521,
+        "max": 101,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1814,
+        "rms": 1.8769,
+        "over12": 0.28,
+        "over36": 0.0742,
+        "max": 114,
+        "error": 0
+      }
+    },
+    "raised": {
+      "still": {
+        "mean": 0.4323,
+        "rms": 1.636,
+        "over12": 0.0703,
+        "over36": 0.0282,
+        "max": 137,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2408,
+        "rms": 1.7339,
+        "over12": 1.0237,
+        "over36": 0.0056,
+        "max": 98,
+        "error": 0
+      }
+    },
+    "field": {
+      "still": {
+        "mean": 0.2109,
+        "rms": 1.0515,
+        "over12": 0.0308,
+        "over36": 0.0107,
+        "max": 118,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0151,
+        "rms": 0.2389,
+        "over12": 0.0025,
+        "over36": 0.0007,
+        "max": 138,
+        "error": 0
+      }
+    },
+    "south": {
+      "still": {
+        "mean": 1.7149,
+        "rms": 7.9223,
+        "over12": 1.9599,
+        "over36": 1.1362,
+        "max": 123,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.4449,
+        "rms": 2.6013,
+        "over12": 2.3994,
+        "over36": 0.0132,
+        "max": 115,
+        "error": 0
+      }
+    },
+    "path": {
+      "still": {
+        "mean": 0.102,
+        "rms": 0.7746,
+        "over12": 0.0249,
+        "over36": 0.0079,
+        "max": 81,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0429,
+        "rms": 0.2897,
+        "over12": 0.0066,
+        "over36": 0.0008,
+        "max": 58,
+        "error": 0
+      }
+    }
+  },
+  "noTAA": {
+    "plaza": {
+      "still": {
+        "mean": 0.0004,
+        "rms": 0.02,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1752,
+        "rms": 0.6956,
+        "over12": 0.0471,
+        "over36": 0.0002,
+        "max": 47,
+        "error": 0
+      }
+    },
+    "apron": {
+      "still": {
+        "mean": 0.0006,
+        "rms": 0.0246,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2474,
+        "rms": 1.6684,
+        "over12": 0.8029,
+        "over36": 0.0127,
+        "max": 60,
+        "error": 0
+      }
+    },
+    "platform": {
+      "still": {
+        "mean": 0.0129,
+        "rms": 0.1136,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1728,
+        "rms": 0.7086,
+        "over12": 0.0445,
+        "over36": 0.0009,
+        "max": 39,
+        "error": 0
+      }
+    },
+    "road": {
+      "still": {
+        "mean": 0.0371,
+        "rms": 0.1926,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0409,
+        "rms": 0.753,
+        "over12": 0.0464,
+        "over36": 0.0135,
+        "max": 120,
+        "error": 0
+      }
+    },
+    "track": {
+      "still": {
+        "mean": 0.0133,
+        "rms": 0.1153,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2134,
+        "rms": 2.0998,
+        "over12": 0.2758,
+        "over36": 0.0904,
+        "max": 127,
+        "error": 0
+      }
+    },
+    "raised": {
+      "still": {
+        "mean": 0.0552,
+        "rms": 0.2349,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2484,
+        "rms": 1.7522,
+        "over12": 1.0462,
+        "over36": 0.0051,
+        "max": 118,
+        "error": 0
+      }
+    },
+    "field": {
+      "still": {
+        "mean": 0.2568,
+        "rms": 0.5261,
+        "over12": 0,
+        "over36": 0,
+        "max": 3,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0153,
+        "rms": 0.2398,
+        "over12": 0.0025,
+        "over36": 0.0007,
+        "max": 138,
+        "error": 0
+      }
+    },
+    "south": {
+      "still": {
+        "mean": 0.5212,
+        "rms": 0.7596,
+        "over12": 0,
+        "over36": 0,
+        "max": 4,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.4473,
+        "rms": 2.5985,
+        "over12": 2.3891,
+        "over36": 0.0132,
+        "max": 118,
+        "error": 0
+      }
+    },
+    "path": {
+      "still": {
+        "mean": 0,
+        "rms": 0,
+        "over12": 0,
+        "over36": 0,
+        "max": 0,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0496,
+        "rms": 0.3722,
+        "over12": 0.0167,
+        "over36": 0.0005,
+        "max": 58,
+        "error": 0
+      }
+    }
+  },
+  "plain": {
+    "plaza": {
+      "still": {
+        "mean": 0.0002,
+        "rms": 0.0137,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1678,
+        "rms": 0.7347,
+        "over12": 0.0656,
+        "over36": 0.0003,
+        "max": 38,
+        "error": 0
+      }
+    },
+    "apron": {
+      "still": {
+        "mean": 0.0006,
+        "rms": 0.0239,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2349,
+        "rms": 1.7432,
+        "over12": 0.8585,
+        "over36": 0.0165,
+        "max": 54,
+        "error": 0
+      }
+    },
+    "platform": {
+      "still": {
+        "mean": 0.0109,
+        "rms": 0.1046,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.1811,
+        "rms": 0.7639,
+        "over12": 0.055,
+        "over36": 0.0006,
+        "max": 38,
+        "error": 0
+      }
+    },
+    "road": {
+      "still": {
+        "mean": 0.0362,
+        "rms": 0.1903,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.036,
+        "rms": 0.9683,
+        "over12": 0.0569,
+        "over36": 0.025,
+        "max": 136,
+        "error": 0
+      }
+    },
+    "track": {
+      "still": {
+        "mean": 0.0132,
+        "rms": 0.1147,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2126,
+        "rms": 2.1802,
+        "over12": 0.3017,
+        "over36": 0.089,
+        "max": 118,
+        "error": 0
+      }
+    },
+    "raised": {
+      "still": {
+        "mean": 0.0426,
+        "rms": 0.2063,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.2968,
+        "rms": 2.0872,
+        "over12": 1.1425,
+        "over36": 0.0111,
+        "max": 102,
+        "error": 0
+      }
+    },
+    "field": {
+      "still": {
+        "mean": 0.2273,
+        "rms": 0.4946,
+        "over12": 0,
+        "over36": 0,
+        "max": 3,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0157,
+        "rms": 0.2466,
+        "over12": 0.0027,
+        "over36": 0.0007,
+        "max": 155,
+        "error": 0
+      }
+    },
+    "south": {
+      "still": {
+        "mean": 0.4631,
+        "rms": 0.7065,
+        "over12": 0,
+        "over36": 0,
+        "max": 4,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.4839,
+        "rms": 2.8283,
+        "over12": 2.7398,
+        "over36": 0.0202,
+        "max": 127,
+        "error": 0
+      }
+    },
+    "path": {
+      "still": {
+        "mean": 0,
+        "rms": 0,
+        "over12": 0,
+        "over36": 0,
+        "max": 0,
+        "error": 0
+      },
+      "glide": {
+        "mean": 0.0211,
+        "rms": 0.2566,
+        "over12": 0.0046,
+        "over36": 0.0005,
+        "max": 82,
+        "error": 0
+      }
+    }
+  }
+}

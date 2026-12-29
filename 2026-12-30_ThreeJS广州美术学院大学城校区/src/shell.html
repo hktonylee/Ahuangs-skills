@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#231f1b"><link rel="icon" href="data:,">
+<title>广州美术学院 · 大学城校区</title>
+<style>/* STYLE */</style></head>
+<body>
+<canvas id="view" aria-label="广州美术学院大学城校区三维实景漫游"></canvas>
+<div id="pins"></div>
+<main id="ui">
+ <header><svg viewBox="0 0 38 38" width="38" height="38" fill="none" aria-hidden="true"><rect width="38" height="38" rx="4" fill="#b83e29"/><path d="M6 10l20-4 6 3-21 4.5L6 11zm0 6 20-4 6 3-21 4.5L6 17zm0 6 20-4 6 3-21 4.5L6 23zm5 6 3-.7V32l-3 .6zm8-1.6 3-.6v4.5l-3 .7zm8-1.6 3-.7v4.7l-3 .6z" fill="currentColor"/></svg>
+  <div><h1>广州美术学院<span>大学城校区</span></h1><small>GUANGZHOU ACADEMY OF FINE ARTS</small></div>
+ </header>
+ <div class="tools">
+  <button id="sky" class="glass"></button>
+  <div id="maptools" class="glass"></div>
+ </div>
+ <div class="scale"><button id="home" aria-label="返回初始视角" title="返回初始视角 (H)">
+  <svg viewBox="0 0 56 56" id="compass" fill="none">
+  <circle cx="28" cy="28" r="21.5" stroke="#fff9" stroke-dasharray="1 4.629"/>
+  <path d="M28 11 34 33 28 29 22 33Z" fill="#ff8062"/><path d="M28 44 34 33 28 29 22 33Z" fill="currentColor"/>
+  <text x="28" y="6" fill="white" font-size="8" text-anchor="middle" font-weight="700">N</text></svg>
+ </button><span id="meter"></span></div>
+ <nav class="glass"></nav>
+ <div id="cue"></div>
+ <aside class="glass" hidden><strong>浏览操作</strong><div id="tips"></div></aside>
+ <div id="progress"><i></i></div>
+</main>
+<div id="loading"><div>广州美术学院</div><span>大学城校区</span><i></i></div>
+<script>/* APP */</script>
+</body></html>

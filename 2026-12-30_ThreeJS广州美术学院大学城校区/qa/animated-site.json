@@ -1,0 +1,94 @@
+{
+  "normal": {
+    "plaza": {
+      "animated": {
+        "mean": 0.0067,
+        "rms": 0.0887,
+        "over12": 0,
+        "over36": 0,
+        "max": 10,
+        "error": 0
+      }
+    },
+    "apron": {
+      "animated": {
+        "mean": 0.0078,
+        "rms": 0.1455,
+        "over12": 0.0002,
+        "over36": 0,
+        "max": 15,
+        "error": 0
+      }
+    },
+    "platform": {
+      "animated": {
+        "mean": 0.0045,
+        "rms": 0.0669,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      }
+    },
+    "road": {
+      "animated": {
+        "mean": 0.0031,
+        "rms": 0.0892,
+        "over12": 0.0005,
+        "over36": 0.0001,
+        "max": 49,
+        "error": 0
+      }
+    },
+    "track": {
+      "animated": {
+        "mean": 0,
+        "rms": 0.0015,
+        "over12": 0,
+        "over36": 0,
+        "max": 1,
+        "error": 0
+      }
+    },
+    "raised": {
+      "animated": {
+        "mean": 0.0148,
+        "rms": 0.257,
+        "over12": 0.0075,
+        "over36": 0,
+        "max": 34,
+        "error": 0
+      }
+    },
+    "field": {
+      "animated": {
+        "mean": 0.0011,
+        "rms": 0.0722,
+        "over12": 0.0001,
+        "over36": 0,
+        "max": 17,
+        "error": 0
+      }
+    },
+    "south": {
+      "animated": {
+        "mean": 0.0502,
+        "rms": 0.4826,
+        "over12": 0.0225,
+        "over36": 0.0007,
+        "max": 89,
+        "error": 0
+      }
+    },
+    "path": {
+      "animated": {
+        "mean": 0.0044,
+        "rms": 0.117,
+        "over12": 0.0012,
+        "over36": 0,
+        "max": 30,
+        "error": 0
+      }
+    }
+  }
+}
